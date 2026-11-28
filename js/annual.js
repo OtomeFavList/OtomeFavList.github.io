@@ -30,8 +30,6 @@ const annualExportDefault = {
     reporterColor: "#b33a3a"      // 修改：填表人文字色
 };
 
-}
-
 // 补丁：存档读取容错，解析失败不立即删除存档
 const ANNUAL_BACKUP_SUFFIX = "-backup";
 const ANNUAL_BACKUP_TIME_SUFFIX = "-backup-time";
@@ -101,7 +99,6 @@ function loadAnnualExportConfig() {
         config = {...annualExportDefault};
     }
 
-    }
     // input[type=color] 只接受 #rrggbb 六位格式，旧数据中存的 #eee 三位简写会被移动端浏览器回退为黑色 #000000
     // 修改：扩展到新字段
     // 新增：barColor 到修复数组
