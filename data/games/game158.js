@@ -213,8 +213,8 @@ const gameData = {
             isFdSub: false,
             images: [
                 { srcList: ["char/158/Ayumu.png",
-                            "char/158/Ayumu.png",
-                            "char/158/Ayumu.png"], type: "base" }
+                            "char/158/Ayumu2.png",
+                            "char/158/Ayumu3.png"], type: "base" }
             ]
         },
         // 千代松万太郎
@@ -228,7 +228,7 @@ const gameData = {
             isFdSub: false,
             images: [
                 { srcList: ["char/158/Bantarou.png",
-                            "char/158/Bantarou1.png",
+                            "char/158/Bantarou2.png",
                             "char/158/Bantarou3.png",
                             "char/158/Bantarou4.png"], type: "base" }
             ]
