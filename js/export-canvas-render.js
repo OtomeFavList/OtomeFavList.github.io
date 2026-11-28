@@ -324,7 +324,7 @@ async function loadImagesWithLimit(urlList, limit) {
     failList
   };
   if (failList.length > 0) {
-    console.warn("⚠️ 部分图片加载失败，继续渲染（空白占位）：", failList);
+    console.warn("⚠️ 部分图片加载失败，绘制失败占位：", failList);
   }
   // 多层帧等待，完成光栅化，解决 bitmap resolve 但绘制空白
   await new Promise(r => requestAnimationFrame(r));
