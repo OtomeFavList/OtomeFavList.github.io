@@ -278,7 +278,7 @@ async function loadImagesWithLimit(urlList, limit) {
     if (!val) failList.push(u);
   }
   if (failList.length > 0) {
-    console.warn("⚠️ annual 部分图片加载失败，继续渲染（空白占位）：", failList);
+    console.warn("⚠️ annual 部分图片加载失败，绘制提示占位：", failList);
   }
   return { resultMap, failList };
 }
