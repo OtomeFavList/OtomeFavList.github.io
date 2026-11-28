@@ -87,7 +87,7 @@ const gameData = {
             images: [
                 { srcList: ["char/158/Kyosuke.png",
                             "char/158/Kyosuke2.png",
-                            "char/158/Kyosuke2.png"], type: "base" }
+                            "char/158/Kyosuke3.png"], type: "base" }
             ]
         },
         // 諏訪怜治
