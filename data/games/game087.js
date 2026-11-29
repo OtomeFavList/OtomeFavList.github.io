@@ -34,8 +34,8 @@ const gameData = {
             isHidden: false,
             isFD: false,
             images: [
-                { srcList: ["char/087/Kan.jpg",
-                            "char/087/Kan2.jpg"], type: "base" },
+                { srcList: ["char/087/Nin.jpg",
+                            "char/087/Nin2.jpg"], type: "base" },
             ]
         },
         // 間宮仁章
@@ -70,8 +70,8 @@ const gameData = {
             isHidden: false,
             isFD: false,
             images: [
-                { srcList: ["char/087/Nin.jpg",
-                            "char/087/Nin2.jpg"], type: "base" },
+                { srcList: ["char/087/Kan.jpg",
+                            "char/087/Kan2.jpg"], type: "base" },
             ]
         },
         // 鳴海暁乃
