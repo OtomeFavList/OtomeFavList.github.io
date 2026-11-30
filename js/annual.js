@@ -3692,6 +3692,8 @@ function realInitAnnualModule(){
 export function initAnnualModule(){
     if(!window._annualPanelClickBound){
         document.addEventListener("click",(e)=>{
+            // 补丁：点击剧透弹窗时，不触发选择弹窗的遮罩关闭与按钮判定
+            if (e.target.closest("#spoiler-modal")) return;
             // 新增：五、其他模块按钮
             const alsoAddBtn = e.target.closest('[data-other-action="addAlso"]');
             if (alsoAddBtn) { openAnnualGlobalGameModal(null, "otherAlso"); return; }
