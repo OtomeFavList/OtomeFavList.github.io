@@ -2,7 +2,7 @@
 // ℹ️配角名未校对/续作内容未汉化/未官中，官中发售后需要修改：游戏名、发售年份、汉化厂商、封面图、info图、角色名
 const gameData = {
     id: "game160", // 全局唯一ID，不可重复，如 game001
-    name: "Re:BIRTHDAY SONG ~恋を唄う死~ Another record",
+    name: "Re:BIRTHDAY SONG~恋を唄う死神~another record",
     year: "2016",
     publisher: ["honeybee"],
     cnStudio: "暂无",
