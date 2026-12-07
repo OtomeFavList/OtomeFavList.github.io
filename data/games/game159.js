@@ -1,7 +1,7 @@
 // ✅已核对信息
 // ℹ️未官中，官中发售后需要修改：游戏名、发售年份、汉化厂商、封面图、info图、角色名
 const gameData = {
-    id: "game159", // 全局唯一ID，不可重复，如 game001
+    id: "game159",
     name: "DIG-ROCK -Documentary of Youthful Sounds-",
     year: "2025",
     publisher: ["MintLip"],
@@ -27,6 +27,7 @@ const gameData = {
             images: [
                 { srcList: ["char/159/Akane.png",
                             "char/159/Akane2.png"], type: "base" }
+                ]
         },
         // 墨染妃志
         {
