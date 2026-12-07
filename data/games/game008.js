@@ -24,7 +24,7 @@ const gameData = {
         {name:"小和泉いづみ", lang:"zh"},
         {name:"真崎結衣", lang:"zh"},
         {name:"有栖川あやみ", lang:"zh"},
-        {name:"久遠まひ", lang:"zh"},
+        {name:"久遠まひろ", lang:"zh"},
         {name:"三芳秀克", lang:"zh"},
         {name:"秋月ひろ", lang:"zh"},
         {name:"株式会社PolkaDot", lang:"zh"},
