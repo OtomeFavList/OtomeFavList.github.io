@@ -1,4 +1,4 @@
-// ⚠️已核对信息/未发售官网信息未完善/编剧、原画信息不确切，FD内容未添加/FD官网差分未制作/续作官网差分未制作/立绘差分未制作/立绘未重置/配角未添加/封面不清晰
+// ⚠️编剧信息未完善
 // ℹ️未官中，官中发售后需要修改：游戏名、发售年份、汉化厂商、封面图、info图、角色名
 const gameData = {
     id: "game162", // 全局唯一ID，不可重复，如 game001
@@ -7,14 +7,10 @@ const gameData = {
     publisher: ["Voltage"],
     cnStudio: "暂无",
     writer: [
-        {name:"中文编剧", lang:"zh"},
-        {name:"日文编剧", lang:"ja"},
-        {name:"英文编剧", lang:"en"}
+        {name:"未知", lang:"zh"}
     ],
     art: [
-        {name:"中文原画", lang:"zh"},
-        {name:"日文原画", lang:"ja"},
-        {name:"英文原画", lang:"en"}
+        {name:"双葉はづき", lang:"zh"}
     ],
     cover: "game/162.png", // 相对路径，游戏封面
     charList: [
