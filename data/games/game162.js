@@ -24,189 +24,190 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/162/.png"], type: "base" }
+                { srcList: ["char/162/Mayu.jpg",
+                            "char/162/Mayu2.jpg"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // アキア·モーナス
         {
             id: "g162_m01",
-            name: "男主1",
+            name: "アキア·モーナス",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/162/.png"], type: "base" }
+                { srcList: ["char/162/Aquia.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // ディア·ベルフェ
         {
             id: "g162_m02",
-            name: "男主2",
+            name: "ディア·ベルフェ",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/162/.png"], type: "base" }
+                { srcList: ["char/162/Dia.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // フェン·モデア
         {
             id: "g162_m03",
-            name: "男主3",
+            name: "フェン·モデア",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/162/.png"], type: "base" }
+                { srcList: ["char/162/Fenn.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // グラス·ホッズ
         {
             id: "g162_m04",
-            name: "男主4",
+            name: "グラス·ホッズ",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/162/.png"], type: "base" }
+                { srcList: ["char/162/Grasse.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // ガイ·モーナス
         {
             id: "g162_m05",
-            name: "男主5",
+            name: "ガイ·モーナス",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/162/.png"], type: "base" }
+                { srcList: ["char/162/Guy.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // ジャスパー·レーン
         {
             id: "g162_m06",
-            name: "男主5",
+            name: "ジャスパー·レーン",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/162/.png"], type: "base" }
+                { srcList: ["char/162/Jasper.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // ナイト
         {
             id: "g162_m07",
-            name: "男主5",
+            name: "ナイト",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/162/.png"], type: "base" }
+                { srcList: ["char/162/Knight.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // ランス·サータ
         {
             id: "g162_m08",
-            name: "男主5",
+            name: "ランス·サータ",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/162/.png"], type: "base" }
+                { srcList: ["char/162/Lance.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // ルウ
         {
             id: "g162_m09",
-            name: "男主5",
+            name: "ルウ",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/162/.png"], type: "base" }
+                { srcList: ["char/162/Leu.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // リント·ベルフェ
         {
             id: "g162_m10",
-            name: "男主5",
+            name: "リント·ベルフェ",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/162/.png"], type: "base" }
+                { srcList: ["char/162/Lint.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // リオ·ルゼル
         {
             id: "g162_m11",
-            name: "男主5",
+            name: "リオ·ルゼル",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/162/.png"], type: "base" }
+                { srcList: ["char/162/Rio.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // ロイ·レヴィア
         {
             id: "g162_m12",
-            name: "男主5",
+            name: "ロイ·レヴィア",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/162/.png"], type: "base" }
+                { srcList: ["char/162/Roy.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // ティーノ·メイズ
         {
             id: "g162_m13",
-            name: "男主5",
+            name: "ティーノ·メイズ",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/162/.png"], type: "base" }
+                { srcList: ["char/162/Tino.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // トア·キフェル
         {
             id: "g162_m14",
-            name: "男主5",
+            name: "トア·キフェル",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/162/.png"], type: "base" }
+                { srcList: ["char/162/Toa.png"], type: "base" }
             ]
         }
     ]
