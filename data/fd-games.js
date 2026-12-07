@@ -13,6 +13,7 @@ const fdGameFileNames = [
     "fd046.js", "fd047.js", "fd048.js", "fd049.js", "fd050.js",
     "fd051.js", "fd052.js", "fd053.js", "fd054.js", "fd055.js",
     "fd056.js", "fd057.js", "fd058.js", "fd059.js", "fd060.js",
+    "fd061.js", "fd062.js"
 ];
 window.fdGameList = [];
 
