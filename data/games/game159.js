@@ -1,15 +1,159 @@
-DIG-ROCK -Documentary of Youthful Sounds-
-开发: ALTERGEAR、デザインファクトリー
-发行: アイディアファクトリー
-剧本: 関涼子
-原作: MintLip
-平台: Nintendo Switch
-游戏类型: ドキュメンタリーADV
-发行日期: 2025-08-28
-售价:
-通常版 8,580円（税込）
-特装版 10,780円（税込）
-ＤＬ版 8,580円（税込）
-导演: General Director: 久保嶋愛香（ティームエンタテインメント）、Game Director: 椎名あとり
-人物设定: 真久
-原画: 猫井アユ（Impish Crow）、六月ロク（RUBIA Leopard）
+// ✅已核对信息
+// ℹ️配角名未校对/续作内容未汉化/未官中，官中发售后需要修改：游戏名、发售年份、汉化厂商、封面图、info图、角色名
+const gameData = {
+    id: "game159", // 全局唯一ID，不可重复，如 game001
+    name: "DIG-ROCK -Documentary of Youthful Sounds-",
+    year: "2025",
+    publisher: ["MintLip"],
+    cnStudio: "暂无",
+    writer: [
+        {name:"関涼子", lang:"zh"}
+    ],
+    art: [
+        {name:"猫井アユ", lang:"zh"},
+        {name:"六月ロク", lang:"zh"}
+    ],
+    cover: "game/159.jpg", // 相对路径，游戏封面
+    charList: [
+        // 日暮茜
+        {
+            id: "g159_m01",
+            name: "日暮茜",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: false,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/159/Akane.png",
+                            "char/159/Akane2.png"], type: "base" }
+        },
+        // 墨染妃志
+        {
+            id: "g159_m02",
+            name: "墨染妃志",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: false,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/159/Haiji.png",
+                            "char/159/Haiji2.png"], type: "base" }
+            ]
+        },
+        // 柴咲雲雀
+        {
+            id: "g159_m03",
+            name: "柴咲雲雀",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: false,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/159/Hibari.png",
+                            "char/159/Hibari2.png"], type: "base" }
+            ]
+        },
+        // 時任黒乃
+        {
+            id: "g159_m04",
+            name: "時任黒乃",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: false,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/159/Kurono.png",
+                            "char/159/Kurono2.png"], type: "base" }
+            ]
+        },
+        // 冬木真白
+        {
+            id: "g159_m05",
+            name: "冬木真白",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: false,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/159/Mashiro.png",
+                            "char/159/Mashiro2.png"], type: "base" }
+            ]
+        },
+        // 葉山充弦
+        {
+            id: "g159_m06",
+            name: "葉山充弦",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: false,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/159/Mitsuru.png",
+                            "char/159/Mitsuru2.png"], type: "base" }
+            ]
+        },
+        // 巌原獅紀
+        {
+            id: "g159_m07",
+            name: "巌原獅紀",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: false,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/159/Shiki.png"], type: "base" }
+            ]
+        },
+        // 飛倉奏空
+        {
+            id: "g159_m08",
+            name: "飛倉奏空",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: false,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/159/Sora.png"], type: "base" }
+            ]
+        },
+        // 水川叶希
+        {
+            id: "g159_m09",
+            name: "水川叶希",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: false,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/159/Toki.png",
+                            "char/159/Toki2.png"], type: "base" }
+            ]
+        },
+        // 野中つぐみ
+        {
+            id: "g159_m10",
+            name: "野中つぐみ",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: false,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/159/Tsugumi.png",
+                            "char/159/Tsugumi2.png"], type: "base" }
+            ]
+        }
+    ]
+};
+
+// ESModule导出
+export { gameData };
