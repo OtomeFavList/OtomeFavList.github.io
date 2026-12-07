@@ -55,8 +55,7 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/161/Shizuru.png",
-                            "char/161/Shizuru2.png"], type: "base" }
+                { srcList: ["char/161/Shizuru.png"], type: "base" }
             ]
         },
         // ソラ
