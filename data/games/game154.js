@@ -1,4 +1,4 @@
-// ⚠️未发售官网信息未完善
+// ✅已核对信息
 // ℹ️未官中，官中发售后需要修改：游戏名、发售年份、汉化厂商、封面图、info图、角色名
 const gameData = {
     id: "game154", // 全局唯一ID，不可重复，如 game001
@@ -7,7 +7,9 @@ const gameData = {
     publisher: ["Otomate"],
     cnStudio: "暂无",
     writer: [
-        {name:"未知", lang:"zh"}
+        {name:"山根敬洋", lang:"zh"},
+        {name:"株式会社テンダゲームス", lang:"zh"},
+        {name:"シナリオチーム", lang:"ja"},
     ],
     art: [
         {name:"中村龍徳", lang:"zh"}
