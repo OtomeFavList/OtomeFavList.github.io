@@ -33,7 +33,7 @@ const allGameFileNames = [
     "game146.js", "game147.js", "game148.js", "game149.js", "game150.js",
     "game151.js", "game152.js", "game153.js", "game154.js", "game155.js",
     "game156.js", "game157.js", "game158.js", "game159.js", "game160.js",
-    "game161.js", "game162.js", "game163.js"
+    "game161.js", "game162.js", "game163.js", "game164.js"
 ];
 
 // 全局游戏数据存储容器
