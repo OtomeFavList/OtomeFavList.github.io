@@ -3,7 +3,7 @@
 const gameData = {
     id: "game164", // 全局唯一ID，不可重复，如 game001
     name: "源狼 GENROH",
-    year: "2027",
+    year: "2012",
     publisher: ["Otomate"],
     cnStudio: "暂无",
     writer: [
@@ -15,271 +15,265 @@ const gameData = {
     ],
     cover: "game/164.jpg", // 相对路径，游戏封面
     charList: [
-        // 女主模板 female
+        // 沙耶
         {
             id: "g164_f01",
-            name: "女主A",
+            name: "沙耶",
             gender: "female",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/164/.png",
-                            "char/164/2.png"], type: "base" }
+                { srcList: ["char/164/Saya.png",
+                            "char/164/Saya2.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // 武蔵坊弁慶
         {
             id: "g164_m01",
-            name: "男主1",
+            name: "武蔵坊弁慶",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/164/.png",
-                            "char/164/2.png"], type: "base" }
+                { srcList: ["char/164/Benkei.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // 琥太郎
         {
             id: "g164_m02",
-            name: "男主2",
+            name: "琥太郎",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/164/.png",
-                            "char/164/2.png"], type: "base" }
+                { srcList: ["char/164/Kotarou.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // 御影
         {
             id: "g164_m03",
-            name: "男主3",
+            name: "御影",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/164/.png",
-                            "char/164/2.png"], type: "base" }
+                { srcList: ["char/164/Mikage.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // 佐藤忠信
         {
             id: "g164_m04",
-            name: "男主4",
+            name: "佐藤忠信",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/164/.png",
-                            "char/164/2.png"], type: "base" }
+                { srcList: ["char/164/Tadanobu.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // 佐藤継信
         {
             id: "g164_m05",
-            name: "男主5",
+            name: "佐藤継信",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/164/.png",
-                            "char/164/2.png"], type: "base" }
+                { srcList: ["char/164/Tsugunobu.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // 源義経
         {
             id: "g164_m06",
-            name: "男主5",
+            name: "源義経",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/164/.png",
-                            "char/164/2.png"], type: "base" }
+                { srcList: ["char/164/Yoshitsune.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // 平敦盛
         {
             id: "g164_s01",
-            name: "配角",
+            name: "平敦盛",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/164/.png"], type: "base" }
+                { srcList: ["char/164/Atsumori.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // 千鳥
         {
             id: "g164_s02",
-            name: "配角",
+            name: "千鳥",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/164/.png"], type: "base" }
+                { srcList: ["char/164/Chidori.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // 白雲
         {
             id: "g164_s03",
-            name: "配角",
+            name: "白雲",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/164/.png"], type: "base" }
+                { srcList: ["char/164/Hakuen.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // 藤原秀衡
         {
             id: "g164_s04",
-            name: "配角",
+            name: "藤原秀衡",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/164/.png"], type: "base" }
+                { srcList: ["char/164/Hidehira.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // 後白河法皇
         {
             id: "g164_s05",
-            name: "配角",
+            name: "後白河法皇",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/164/.png"], type: "base" }
+                { srcList: ["char/164/Houou.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // 平清盛
         {
             id: "g164_s06",
-            name: "配角",
+            name: "平清盛",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/164/.png"], type: "base" }
+                { srcList: ["char/164/Kiyomori.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // 藤原国衡
         {
             id: "g164_s07",
-            name: "配角",
+            name: "藤原国衡",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/164/.png"], type: "base" }
+                { srcList: ["char/164/Kunihara.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // 吉次信高
         {
             id: "g164_s08",
-            name: "配角",
+            name: "吉次信高",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/164/.png"], type: "base" }
+                { srcList: ["char/164/Nobutaka.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // 平教経
         {
             id: "g164_s09",
-            name: "配角",
+            name: "平教経",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/164/.png"], type: "base" }
+                { srcList: ["char/164/Noritsune.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // 平知盛
         {
             id: "g164_s10",
-            name: "配角",
+            name: "平知盛",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/164/.png"], type: "base" }
+                { srcList: ["char/164/Tomomori.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // 八重
         {
             id: "g164_s11",
-            name: "配角",
+            name: "八重",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/164/.png"], type: "base" }
+                { srcList: ["char/164/Yae.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // 藤原泰衡
         {
             id: "g164_s12",
-            name: "配角",
+            name: "藤原泰衡",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/164/.png"], type: "base" }
+                { srcList: ["char/164/Yasuhira.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // 源頼朝
         {
             id: "g164_s13",
-            name: "配角",
+            name: "源頼朝",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/164/.png"], type: "base" }
+                { srcList: ["char/164/Yoritomo.png"], type: "base" }
             ]
         }
     ]
