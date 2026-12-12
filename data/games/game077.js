@@ -1,11 +1,11 @@
 // ✅已核对信息
-// ℹ️未官中，官中发售后需要修改：游戏名、发售年份、汉化厂商、封面图、info图、角色名
+// ℹ️部分配角名未校对
 const gameData = {
     id: "game077", // 全局唯一ID，不可重复，如 game001
-    name: "DYNAMIC CHORD feat.Liar-S Remaster edition",
-    year: "2025",
+    name: "DYNAMIC CHORD 动态和弦 feat.Liar-S Remaster edition",
+    year: "2026",
     publisher: ["honeybee black"],
-    cnStudio: "暂无",
+    cnStudio: "JOYOLAND",
     writer: [
         {name:"高木彩佳", lang:"zh"},
         {name:"浅生柚子", lang:"zh"},
@@ -54,10 +54,10 @@ const gameData = {
                             "char/077/Haruna11.jpg"], type: "base" },
             ]
         },
-        // 檜山朔良
+        // 桧山朔良
         {
             id: "g077_m02",
-            name: "檜山朔良",
+            name: "桧山朔良",
             gender: "male",
             isHidden: false,
             isFD: false,
@@ -96,10 +96,10 @@ const gameData = {
                             "char/077/Suzuno11.jpg"], type: "base" },
             ]
         },
-        // 結崎芹
+        // 结崎芹
         {
             id: "g077_m04",
-            name: "結崎芹",
+            name: "结崎芹",
             gender: "male",
             isHidden: false,
             isFD: false,
@@ -117,10 +117,10 @@ const gameData = {
                             "char/077/Yuisaki11.jpg"], type: "base" },
             ]
         },
-        // 加賀真実
+        // 加贺真实
         {
             id: "g077_s01",
-            name: "加賀真実",
+            name: "加贺真实",
             gender: "male",
             isHidden: false,
             isFD: false,
@@ -159,10 +159,10 @@ const gameData = {
                             "char/077/Shinya2.jpg"], type: "base" }
             ]
         },
-        // 雨宮詩央
+        // 雨宫诗央
         {
             id: "g077_s04",
-            name: "雨宮詩央",
+            name: "雨宫诗央",
             gender: "male",
             isHidden: false,
             isFD: false,
