@@ -10,8 +10,7 @@ const gameData = {
         {name:"山根敬洋", lang:"zh"},
         {name:"高山莉奈", lang:"zh"},
         {name:"亀山来海", lang:"zh"},
-        {name:"株式会社テンダゲームス", lang:"zh"},
-        {name:"シナリオチーム", lang:"ja"},
+        {name:"株式会社テンダゲームス", lang:"zh"}
     ],
     art: [
         {name:"中村龍徳", lang:"zh"}
