@@ -7,7 +7,8 @@ const gameData = {
     publisher: ["Otomate"],
     cnStudio: "暂无",
     writer: [
-        {name:"未知", lang:"zh"}
+        {name:"長野和泉", lang:"zh"},
+        {name:"梅月空", lang:"zh"}
     ],
     art: [
         {name:"薄葉カゲロー", lang:"zh"}
