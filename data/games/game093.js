@@ -111,6 +111,136 @@ const gameData = {
                             "char/093/Yuri5.jpg",
                             "char/093/Yuri6.jpg"], type: "base" },
             ]
+        },
+        // 千比呂
+        {
+            id: "g093_s01",
+            name: "千比呂",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/093/Chihiro.png"], type: "base" }
+            ]
+        },
+        // 火高
+        {
+            id: "g093_s02",
+            name: "火高",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/093/Hidaka.png"], type: "base" }
+            ]
+        },
+        // 蛍
+        {
+            id: "g093_s03",
+            name: "蛍",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/093/Hotaru.png"], type: "base" }
+            ]
+        },
+        // 琥珀
+        {
+            id: "g093_s04",
+            name: "琥珀",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/093/Kohaku.png"], type: "base" }
+            ]
+        },
+        // 姫嶋恭介
+        {
+            id: "g093_s05",
+            name: "姫嶋恭介",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/093/Kyosuke.png"], type: "base" }
+            ]
+        },
+        // 瑪瑙
+        {
+            id: "g093_s06",
+            name: "瑪瑙",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/093/Menou.png"], type: "base" }
+            ]
+        },
+        // 忍野光希
+        {
+            id: "g093_s07",
+            name: "忍野光希",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/093/Mitsuki.png"], type: "base" }
+            ]
+        },
+        // 瑠璃
+        {
+            id: "g093_s08",
+            name: "瑠璃",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/093/Ruri.png"], type: "base" }
+            ]
+        },
+        // 真珠
+        {
+            id: "g093_s09",
+            name: "真珠",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/093/Shinju.png"], type: "base" }
+            ]
+        },
+        // 古ヶ崎栞
+        {
+            id: "g093_s10",
+            name: "古ヶ崎栞",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/093/Shiori.png"], type: "base" }
+            ]
         }
     ]
 };
