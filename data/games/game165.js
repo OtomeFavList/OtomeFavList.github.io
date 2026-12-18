@@ -23,7 +23,7 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/165/Kasumi.png"], type: "base" }
+                { srcList: ["char/165/Kasumi.jpg"], type: "base" }
             ]
         },
         // 京子
@@ -36,7 +36,7 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/165/Kyouko.png"], type: "base" }
+                { srcList: ["char/165/Kyouko.jpeg"], type: "base" }
             ]
         },
         // 平井镜太郎
@@ -49,7 +49,7 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/165/Kyoutaro.png"], type: "base" }
+                { srcList: ["char/165/Kyoutaro.jpeg"], type: "base" }
             ]
         },
         // 雅乐代帐
@@ -62,7 +62,7 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/165/Tobari.png"], type: "base" }
+                { srcList: ["char/165/Tobari.jpeg"], type: "base" }
             ]
         },
         // 橘八寻
@@ -75,7 +75,7 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/165/Yahiro.png"], type: "base" }
+                { srcList: ["char/165/Yahiro.jpeg"], type: "base" }
             ]
         },
         // ？？？
@@ -88,7 +88,7 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/165/？？？.png"], type: "base" }
+                { srcList: ["char/165/？？？.jpg"], type: "base" }
             ]
         },
         // 待宫壮一郎
@@ -101,7 +101,7 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/165/Machimiya.png"], type: "base" }
+                { srcList: ["char/165/Machimiya.jpg"], type: "base" }
             ]
         },
         // 小百合
@@ -114,7 +114,7 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/165/Sayuri.png"], type: "base" }
+                { srcList: ["char/165/Sayuri.jpg"], type: "base" }
             ]
         }
     ]
