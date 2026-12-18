@@ -1,11 +1,11 @@
 // ✅已核对信息
-// ℹ️未官中，官中发售后需要修改：游戏名、发售年份、汉化厂商、封面图、info图、角色名
+// ℹ️配角名未校对
 const gameData = {
     id: "game082", // 全局唯一ID，不可重复，如 game001
-    name: "Cendrillon palikA",
-    year: "2018",
+    name: "Cendrillon palikA 灰姑娘的玻璃鞋",
+    year: "2026",
     publisher: ["Otomate"],
-    cnStudio: "暂无",
+    cnStudio: "JOYOLAND",
     writer: [
         {name:"佐々木麿", lang:"zh"}
     ],
@@ -14,10 +14,10 @@ const gameData = {
     ],
     cover: "game/082.jpg",
     charList: [
-        // 玻ヰ璃＝ラリック
+        // 玻璃
         {
             id: "g082_f01",
-            name: "玻ヰ璃＝ラリック",
+            name: "玻璃",
             gender: "female",
             isHidden: false,
             isFD: false,
@@ -27,10 +27,10 @@ const gameData = {
                             "char/082/Lalique3.jpg"], type: "base" },
             ]
         },
-        // 廻螺＝アマルリック
+        // 迴螺
         {
             id: "g082_m01",
-            name: "廻螺＝アマルリック",
+            name: "迴螺",
             gender: "male",
             isHidden: false,
             isFD: false,
@@ -39,10 +39,10 @@ const gameData = {
                             "char/082/Ela2.jpg"], type: "base" },      // 默认基础图，始终加载
             ]
         },
-        // 歌紫歌＝ガレ
+        // 歌紫歌
         {
             id: "g082_m02",
-            name: "歌紫歌＝ガレ",
+            name: "歌紫歌",
             gender: "male",
             isHidden: false,
             isFD: false,
@@ -51,10 +51,10 @@ const gameData = {
                             "char/082/Kashika2.jpg"], type: "base" },
             ]
         },
-        // 黒禰＝スピネル
+        // 黑祢
         {
             id: "g082_m03",
-            name: "黒禰＝スピネル",
+            name: "黑祢",
             gender: "male",
             isHidden: false,
             isFD: false,
@@ -63,10 +63,10 @@ const gameData = {
                             "char/082/Klone2.jpg"], type: "base" },
             ]
         },
-        // 泣虎＝ピオニー
+        // 泣虎
         {
             id: "g082_m04",
-            name: "泣虎＝ピオニー",
+            name: "泣虎",
             gender: "male",
             isHidden: false,
             isFD: false,
@@ -76,10 +76,10 @@ const gameData = {
                             "char/082/Natra3.jpg"], type: "base" },
             ]
         },
-        // 綸燈＝ウェステリア
+        // 纶灯
         {
             id: "g082_m05",
-            name: "綸燈＝ウェステリア",
+            name: "纶灯",
             gender: "male",
             isHidden: false,
             isFD: false,
@@ -89,10 +89,10 @@ const gameData = {
                             "char/082/Rindo3.jpg"], type: "base" },
             ]
         },
-        // 紫鳶＝クリノクロア
+        // 紫鸢
         {
             id: "g082_m06",
-            name: "紫鳶＝クリノクロア",
+            name: "紫鸢",
             gender: "male",
             isHidden: false,
             isFD: false,
@@ -101,10 +101,10 @@ const gameData = {
                             "char/082/Shien2.jpg"], type: "base" },
             ]
         },
-        // 憂漣＝ミュラー
+        // 忧涟
         {
             id: "g082_m07",
-            name: "憂漣＝ミュラー",
+            name: "忧涟",
             gender: "male",
             isHidden: false,
             isFD: false,
@@ -113,10 +113,10 @@ const gameData = {
                             "char/082/Ulen2.jpg"], type: "base" },
             ]
         },
-        // 衿栖＝シュナイダー
+        // 衿栖
         {
             id: "g082_s01",
-            name: "衿栖＝シュナイダー",
+            name: "衿栖",
             gender: "male",
             isHidden: false,
             isFD: false,
@@ -126,10 +126,10 @@ const gameData = {
                 { srcList: ["char/082/Elisu.jpg"], type: "base" }
             ]
         },
-        // 糸遠＝ラリック
+        // 糸远
         {
             id: "g082_s02",
-            name: "糸遠＝ラリック",
+            name: "糸远",
             gender: "male",
             isHidden: false,
             isFD: false,
