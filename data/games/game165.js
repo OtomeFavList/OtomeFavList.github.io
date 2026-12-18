@@ -23,7 +23,7 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/165/.png"], type: "base" }
+                { srcList: ["char/165/Kasumi.png"], type: "base" }
             ]
         },
         // 京子
@@ -36,7 +36,7 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/165/.png"], type: "base" }
+                { srcList: ["char/165/Kyouko.png"], type: "base" }
             ]
         },
         // 平井镜太郎
@@ -49,7 +49,7 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/165/.png"], type: "base" }
+                { srcList: ["char/165/Kyoutaro.png"], type: "base" }
             ]
         },
         // 雅乐代帐
@@ -62,7 +62,7 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/165/.png"], type: "base" }
+                { srcList: ["char/165/Tobari.png"], type: "base" }
             ]
         },
         // 橘八寻
@@ -75,7 +75,7 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/165/.png"], type: "base" }
+                { srcList: ["char/165/Yahiro.png"], type: "base" }
             ]
         },
         // ？？？
