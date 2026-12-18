@@ -8,7 +8,9 @@ const gameData = {
     cnStudio: "暂无",
     writer: [
         {name:"井上愁", lang:"zh"},
-        {name:"藤元", lang:"zh"}
+        {name:"藤元", lang:"zh"},
+        {name:"犬小屋煙突", lang:"zh"},
+        {name:"池井菜保", lang:"zh"}
     ],
     art: [
         {name:"仁神ユキタカ", lang:"zh"}
