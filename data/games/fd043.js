@@ -6,8 +6,10 @@ const gameData = {
     publisher: ["Daisy²"],
     cnStudio: "暂无",
     writer: [
-        
+        {name:"宙地", lang:"zh"},
+        {name:"金山じゅん", lang:"zh"},
         {name:"トム", lang:"ja"},
+        {name:"HEADROOM", lang:"en"}
     ],
     art: [
         {name:"石竜子", lang:"zh"},
