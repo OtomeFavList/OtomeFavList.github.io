@@ -107,7 +107,8 @@ const gameData = {
         // 乌枉灯
         {
             id: "g166_h01",
-            name: "乌枉灯",
+            name: "？？？",
+            hiddenName: ["乌枉灯"],
             gender: "male",
             isHidden: true,
             isFD: false,
