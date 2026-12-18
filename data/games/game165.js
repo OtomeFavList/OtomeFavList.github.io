@@ -30,13 +30,15 @@ const gameData = {
         {
             id: "g165_m01",
             name: "京子",
+            hiddenName: ["京"],
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/165/Kyouko.jpeg"], type: "base" }
+                { srcList: ["char/165/Kyouko.jpeg"], type: "base" },
+                { srcList: ["char/165/？？？.jpg"], type: "hidden" }
             ]
         },
         // 平井镜太郎
@@ -78,22 +80,9 @@ const gameData = {
                 { srcList: ["char/165/Yahiro.jpeg"], type: "base" }
             ]
         },
-        // ？？？
-        {
-            id: "g165_s01",
-            name: "配角",
-            gender: "male",
-            isHidden: false,
-            isFD: false,
-            isSub: true,
-            isFdSub: false,
-            images: [
-                { srcList: ["char/165/？？？.jpg"], type: "base" }
-            ]
-        },
         // 待宫壮一郎
         {
-            id: "g165_s02",
+            id: "g165_s01",
             name: "待宫壮一郎",
             gender: "male",
             isHidden: false,
@@ -106,7 +95,7 @@ const gameData = {
         },
         // 小百合
         {
-            id: "g165_s03",
+            id: "g165_s02",
             name: "小百合",
             gender: "male",
             isHidden: false,
