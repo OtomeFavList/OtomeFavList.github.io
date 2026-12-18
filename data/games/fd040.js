@@ -5,7 +5,9 @@ const gameData = {
     publisher: ["BROCCOLI","LicoBiTs"],
     cnStudio: "GSE",
     writer: [
-        {name:"かずら林檎", lang:"ja"}
+        {name:"黒鐙零", lang:"zh"},
+        {name:"かずら林檎", lang:"ja"},
+        {name:"いちの恵理", lang:"ja"},
     ],
     art: [
         {name:"うた", lang:"ja"},
