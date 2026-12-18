@@ -7,7 +7,13 @@ const gameData = {
     publisher: ["MintLip"],
     cnStudio: "暂无",
     writer: [
-        {name:"関涼子", lang:"zh"}
+        {name:"関涼子", lang:"zh"},
+        {name:"星野彼方", lang:"zh"},
+        {name:"鵜森はだし", lang:"zh"},
+        {name:"春野せり", lang:"zh"},
+        {name:"合同会社Re,AER", lang:"zh"},
+        {name:"はぎわらひかる", lang:"ja"},
+        {name:"Salala", lang:"en"},
     ],
     art: [
         {name:"猫井アユ", lang:"zh"},
