@@ -7,7 +7,15 @@ const gameData = {
     publisher: ["Otomate"],
     cnStudio: "暂无",
     writer: [
-        {name:"合同会社Re,AER", lang:"zh"}
+        {name:"合同会社Re,AER", lang:"zh"},
+        {name:"海野凛久", lang:"zh"},
+        {name:"藤川ちより", lang:"zh"},
+        {name:"黒田美優", lang:"zh"},
+        {name:"梅月空", lang:"zh"},
+        {name:"東雲桜子", lang:"zh"},
+        {name:"鵜森はだし", lang:"zh"},
+        {name:"黛日向子", lang:"zh"},
+        {name:"Salala", lang:"en"}
     ],
     art: [
         {name:"董火", lang:"zh"}
