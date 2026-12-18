@@ -7,6 +7,7 @@ const gameData = {
     cnStudio: "暂无",
     writer: [
         {name:"小縞なお", lang:"zh"},
+        {name:"長野和泉", lang:"zh"},
         {name:"かずら林檎", lang:"ja"},
     ],
     art: [
