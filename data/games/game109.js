@@ -96,6 +96,110 @@ const gameData = {
                             "char/109/Rudy2.jpg",
                             "char/109/Rudy3.jpg"], type: "base" },
             ]
+        },
+        // アエス
+        {
+            id: "g109_s01",
+            name: "アエス",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/109/Ahes.png"], type: "base" }
+            ]
+        },
+        // ベルナール·デュトワ
+        {
+            id: "g109_s02",
+            name: "ベルナール·デュトワ",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/109/Bernard.png"], type: "base" }
+            ]
+        },
+        // フィン·フローレス
+        {
+            id: "g109_s03",
+            name: "フィン·フローレス",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/109/Finn.png"], type: "base" }
+            ]
+        },
+        // メイヴィス·レドモンド
+        {
+            id: "g109_s04",
+            name: "メイヴィス·レドモンド",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/109/Mavis.png"], type: "base" }
+            ]
+        },
+        // セルジュ·グラック
+        {
+            id: "g109_s05",
+            name: "セルジュ·グラック",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/109/Serge.png"], type: "base" }
+            ]
+        },
+        // ユリス·ブランシャール
+        {
+            id: "g109_s06",
+            name: "ユリス·ブランシャール",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/109/Ulysse.png"], type: "base" }
+            ]
+        },
+        // ウィリアム·ハント
+        {
+            id: "g109_s07",
+            name: "ウィリアム·ハント",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/109/William.png"], type: "base" }
+            ]
+        },
+        // ゼノ·クイグリー
+        {
+            id: "g109_s08",
+            name: "ゼノ·クイグリー",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/109/Zeno.png"], type: "base" }
+            ]
         }
     ]
 };
