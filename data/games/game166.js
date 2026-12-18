@@ -41,7 +41,7 @@ const gameData = {
             images: [
                 { srcList: ["char/166/Haruki.png",
                             "char/166/Haruki2.jpg",
-                            "char/166/Haruki3.jpeg"], type: "base" }
+                            "char/166/Haruki3.jpg"], type: "base" }
             ]
         },
         // 真白叶依
@@ -56,7 +56,7 @@ const gameData = {
             images: [
                 { srcList: ["char/166/Knoe.png",
                             "char/166/Knoe2.jpg",
-                            "char/166/Knoe3.jpeg"], type: "base" }
+                            "char/166/Knoe3.jpg"], type: "base" }
             ]
         },
         // 神田莲
@@ -71,7 +71,7 @@ const gameData = {
             images: [
                 { srcList: ["char/166/Ren.png",
                             "char/166/Ren2.jpg",
-                            "char/166/Ren3.jpeg"], type: "base" }
+                            "char/166/Ren3.jpg"], type: "base" }
             ]
         },
         // 日比谷理翔
@@ -86,7 +86,7 @@ const gameData = {
             images: [
                 { srcList: ["char/166/Rito.png",
                             "char/166/Rito2.jpg",
-                            "char/166/Rito3.jpeg"], type: "base" }
+                            "char/166/Rito3.jpg"], type: "base" }
             ]
         },
         // 樱叶冬理
@@ -101,7 +101,7 @@ const gameData = {
             images: [
                 { srcList: ["char/166/Touri.png",
                             "char/166/Touri2.jpg",
-                            "char/166/Touri3.jpeg"], type: "base" }
+                            "char/166/Touri3.jpg"], type: "base" }
             ]
         },
         // 乌枉灯
@@ -117,7 +117,7 @@ const gameData = {
             images: [
                 { srcList: ["char/166/Secret.png",
                             "char/166/Secret2.jpg",
-                            "char/166/Secret3.jpeg"], type: "base" }
+                            "char/166/Secret3.jpg"], type: "base" }
             ]
         },
         // 三鹰秋奈
