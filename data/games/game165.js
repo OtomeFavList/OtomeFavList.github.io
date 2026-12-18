@@ -13,10 +13,10 @@ const gameData = {
     ],
     cover: "game/165.jpg", // 相对路径，游戏封面
     charList: [
-        // 九重花純
+        // 九重花纯
         {
             id: "g165_f01",
-            name: "九重花純",
+            name: "九重花纯",
             gender: "female",
             isHidden: false,
             isFD: false,
@@ -39,10 +39,10 @@ const gameData = {
                 { srcList: ["char/165/.png"], type: "base" }
             ]
         },
-        // 平井鏡太郎
+        // 平井镜太郎
         {
             id: "g165_m02",
-            name: "平井鏡太郎",
+            name: "平井镜太郎",
             gender: "male",
             isHidden: false,
             isFD: false,
@@ -52,10 +52,10 @@ const gameData = {
                 { srcList: ["char/165/.png"], type: "base" }
             ]
         },
-        // 雅楽代帳
+        // 雅乐代帐
         {
             id: "g165_m03",
-            name: "雅楽代帳",
+            name: "雅乐代帐",
             gender: "male",
             isHidden: false,
             isFD: false,
@@ -65,10 +65,10 @@ const gameData = {
                 { srcList: ["char/165/.png"], type: "base" }
             ]
         },
-        // 橘八尋
+        // 橘八寻
         {
             id: "g165_m04",
-            name: "橘八尋",
+            name: "橘八寻",
             gender: "male",
             isHidden: false,
             isFD: false,
@@ -76,6 +76,45 @@ const gameData = {
             isFdSub: false,
             images: [
                 { srcList: ["char/165/.png"], type: "base" }
+            ]
+        },
+        // ？？？
+        {
+            id: "g165_s01",
+            name: "配角",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/165/？？？.png"], type: "base" }
+            ]
+        },
+        // 待宫壮一郎
+        {
+            id: "g165_s02",
+            name: "待宫壮一郎",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/165/Machimiya.png"], type: "base" }
+            ]
+        },
+        // 小百合
+        {
+            id: "g165_s03",
+            name: "小百合",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/165/Sayuri.png"], type: "base" }
             ]
         }
     ]
