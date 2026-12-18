@@ -31,7 +31,7 @@ const gameData = {
         // 戸塚陽
         {
             id: "g128_m01",
-            name: "戸塚陽1",
+            name: "戸塚陽",
             gender: "male",
             isHidden: false,
             isFD: false,
@@ -43,8 +43,8 @@ const gameData = {
         },
         // アヌビス·マアト
         {
-            id: "アヌビス·マアト",
-            name: "男主2",
+            id: "g128_m02",
+            name: "アヌビス·マアト",
             gender: "male",
             isHidden: false,
             isFD: false,
