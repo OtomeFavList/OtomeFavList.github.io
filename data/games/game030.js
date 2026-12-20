@@ -84,7 +84,7 @@ const gameData = {
         },
         // 宇津都
         {
-            id: "g030_m04",
+            id: "g030_m05",
             name: "宇津都",
             gender: "male",
             isHidden: false,
