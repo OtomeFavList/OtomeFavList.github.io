@@ -9,6 +9,7 @@ const gameData = {
     writer: [
         {name:"雨宮うた", lang:"zh"},
         {name:"杉原希", lang:"zh"},
+        {name:"仲野うさこ", lang:"zh"},
         {name:"タテマキコ", lang:"ja"}
     ],
     art: [
