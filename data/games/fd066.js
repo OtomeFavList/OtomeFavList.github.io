@@ -12,6 +12,7 @@ const gameData = {
     art: [
         {name:"水野十子", lang:"zh"}
     ],
+    cover: "game/fd066.png",
     charList: [
         // 元宮あかね
         {
