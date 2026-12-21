@@ -101,7 +101,7 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/175/Tsuzuri.png"], type: "base" }
+                { srcList: ["char/175/Tsuzuri.jpg"], type: "base" }
             ]
         }
     ]
