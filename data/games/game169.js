@@ -14,312 +14,312 @@ const gameData = {
     ],
     cover: "game/169.png", // 相对路径，游戏封面
     charList: [
-        // 女主模板 female
+        // 葦原千尋
         {
             id: "g169_f01",
-            name: "女主A",
+            name: "葦原千尋",
             gender: "female",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/2.jpg",
-                            "char/169/.jpg"], type: "base" }
+                { srcList: ["char/169/Chihiro2.jpg",
+                            "char/169/Chihiro.jpg"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // アシュヴィン
         {
             id: "g169_m01",
-            name: "男主1",
+            name: "アシュヴィン",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/2.jpg",
-                            "char/169/.jpg"], type: "base" }
+                { srcList: ["char/169/Asvin2.jpg",
+                            "char/169/Asvin.jpg"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // 布都彦
         {
             id: "g169_m02",
-            name: "男主2",
+            name: "布都彦",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/2.jpg",
-                            "char/169/.jpg"], type: "base" }
+                { srcList: ["char/169/Futsuhiko2.jpg",
+                            "char/169/Futsuhiko.jpg"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // 柊
         {
             id: "g169_m03",
-            name: "男主3",
+            name: "柊",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/2.jpg",
-                            "char/169/.jpg"], type: "base" }
+                { srcList: ["char/169/Hiiragi2.jpg",
+                            "char/169/Hiiragi.jpg"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // 風早
         {
             id: "g169_m04",
-            name: "男主4",
+            name: "風早",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/2.jpg",
-                            "char/169/.jpg"], type: "base" }
+                { srcList: ["char/169/Kazahaya2.jpg",
+                            "char/169/Kazahaya.jpg"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // 那岐
         {
             id: "g169_m05",
-            name: "男主5",
+            name: "那岐",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/2.jpg",
-                            "char/169/.jpg"], type: "base" }
+                { srcList: ["char/169/Nagi2.jpg",
+                            "char/169/Nagi.jpg"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // 葛城忍人
         {
             id: "g169_m06",
-            name: "男主5",
+            name: "葛城忍人",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/2.jpg",
-                            "char/169/.jpg"], type: "base" }
+                { srcList: ["char/169/Oshihito2.jpg",
+                            "char/169/Oshihito.jpg"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // サザキ
         {
             id: "g169_m07",
-            name: "男主5",
+            name: "サザキ",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/2.jpg",
-                            "char/169/.jpg"], type: "base" }
+                { srcList: ["char/169/Sazaki2.jpg",
+                            "char/169/Sazaki.jpg"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // 遠夜
         {
             id: "g169_m08",
-            name: "男主5",
+            name: "遠夜",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/2.jpg",
-                            "char/169/.jpg"], type: "base" }
+                { srcList: ["char/169/Tooya2.jpg",
+                            "char/169/Tooya.jpg"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // 足往
         {
             id: "g169_s01",
-            name: "配角",
+            name: "足往",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/.png"], type: "base" }
+                { srcList: ["char/169/Ashiyuki.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // 大伴道臣
         {
             id: "g169_s02",
-            name: "配角",
+            name: "大伴道臣",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/.png"], type: "base" }
+                { srcList: ["char/169/Doushin.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // エイカ
         {
             id: "g169_s03",
-            name: "配角",
+            name: "エイカ",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/.png"], type: "base" }
+                { srcList: ["char/169/Eiga.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // 一ノ姫
         {
             id: "g169_s04",
-            name: "配角",
+            name: "一ノ姫",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/.png"], type: "base" }
+                { srcList: ["char/169/Ino.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // 狭井君
         {
             id: "g169_s05",
-            name: "配角",
+            name: "狭井君",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/.png"], type: "base" }
+                { srcList: ["char/169/Itsuki.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // 岩長姬
         {
             id: "g169_s06",
-            name: "配角",
+            name: "岩長姬",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/.png"], type: "base" }
+                { srcList: ["char/169/Iwanaga.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // カニガネ
         {
             id: "g169_s07",
-            name: "配角",
+            name: "カニガネ",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/.png"], type: "base" }
+                { srcList: ["char/169/Kanigane.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // 皇
         {
             id: "g169_s08",
-            name: "配角",
+            name: "皇",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/.png"], type: "base" }
+                { srcList: ["char/169/Kou.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // ムドガラ
         {
             id: "g169_s09",
-            name: "配角",
+            name: "ムドガラ",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/.png"], type: "base" }
+                { srcList: ["char/169/Mudogara.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // ナーサティヤ
         {
             id: "g169_s10",
-            name: "配角",
+            name: "ナーサティヤ",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/.png"], type: "base" }
+                { srcList: ["char/169/Nasateya.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // レヴァンタ
         {
             id: "g169_s11",
-            name: "配角",
+            name: "レヴァンタ",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/.png"], type: "base" }
+                { srcList: ["char/169/Rewanta.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // リブ
         {
             id: "g169_s12",
-            name: "配角",
+            name: "リブ",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/.png"], type: "base" }
+                { srcList: ["char/169/Ribu.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // シャニ
         {
             id: "g169_s13",
-            name: "配角",
+            name: "シャニ",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/.png"], type: "base" }
+                { srcList: ["char/169/Shani.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // 夕霧
         {
             id: "g169_s14",
-            name: "配角",
+            name: "夕霧",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/.png"], type: "base" }
+                { srcList: ["char/169/Yuugiri.png"], type: "base" }
             ]
         }
     ]
