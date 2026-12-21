@@ -27,130 +27,129 @@ const gameData = {
                 { srcList: ["char/172/Akane.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // アクラム
         {
             id: "g172_m01",
-            name: "男主1",
+            name: "アクラム",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/172/.png",
-                            "char/172/2.png"], type: "base" }
+                { srcList: ["char/172/Akram.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // 永泉
         {
             id: "g172_m02",
-            name: "男主2",
+            name: "永泉",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/172/.png",
-                            "char/172/2.png"], type: "base" }
+                { srcList: ["char/172/Eisen.png",
+                            "char/172/Eisen2.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // イノリ
         {
             id: "g172_m03",
-            name: "男主3",
+            name: "イノリ",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/172/.png",
-                            "char/172/2.png"], type: "base" }
+                { srcList: ["char/172/Inori.png",
+                            "char/172/Inori2.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // 流山詩紋
         {
             id: "g172_m04",
-            name: "男主4",
+            name: "流山詩紋",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/172/.png",
-                            "char/172/2.png"], type: "base" }
+                { srcList: ["char/172/Shimon.png",
+                            "char/172/Shimon2.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // 藤原鷹通
         {
             id: "g172_m05",
-            name: "男主5",
+            name: "藤原鷹通",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/172/.png",
-                            "char/172/2.png"], type: "base" }
+                { srcList: ["char/172/Takamichi.png",
+                            "char/172/Takamichi2.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // 森村天真
         {
             id: "g172_m06",
-            name: "男主5",
+            name: "森村天真",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/172/.png",
-                            "char/172/2.png"], type: "base" }
+                { srcList: ["char/172/Tenma.png",
+                            "char/172/Tenma2.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // 橘友雅
         {
             id: "g172_m07",
-            name: "男主5",
+            name: "橘友雅",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/172/.png",
-                            "char/172/2.png"], type: "base" }
+                { srcList: ["char/172/Tomomasa.png",
+                            "char/172/Tomomasa2.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // 安倍泰明
         {
             id: "g172_m08",
-            name: "男主5",
+            name: "安倍泰明",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/172/.png",
-                            "char/172/2.png"], type: "base" }
+                { srcList: ["char/172/Yasuaki.png",
+                            "char/172/Yasuaki2.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // 源頼久
         {
             id: "g172_m09",
-            name: "男主5",
+            name: "源頼久",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/172/.png",
-                            "char/172/2.png"], type: "base" }
+                { srcList: ["char/172/Yoritada.png",
+                            "char/172/Yoritada2.png"], type: "base" }
             ]
         },
         // 多季史
@@ -166,69 +165,69 @@ const gameData = {
                 { srcList: ["char/172/Suefumi.png"], type: "base" }
             
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // 藤姫
         {
             id: "g172_s01",
-            name: "配角",
+            name: "藤姫",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/172/.png"], type: "base" }
+                { srcList: ["char/172/Fujihime.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // イクティダール
         {
             id: "g172_s02",
-            name: "配角",
+            name: "イクティダール",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/172/.png"], type: "base" }
+                { srcList: ["char/172/Ikutidaal.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // ラン
         {
             id: "g172_s03",
-            name: "配角",
+            name: "ラン",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/172/.png"], type: "base" }
+                { srcList: ["char/172/Ran.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // セフル
         {
             id: "g172_s04",
-            name: "配角",
+            name: "セフル",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/172/.png"], type: "base" }
+                { srcList: ["char/172/Sefuru.png"], type: "base" }
             ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // シリン
         {
             id: "g172_s05",
-            name: "配角",
+            name: "シリン",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/172/.png"], type: "base" }
+                { srcList: ["char/172/Shirin.png"], type: "base" }
             ]
         }
     ]
