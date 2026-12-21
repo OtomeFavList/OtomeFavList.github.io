@@ -24,8 +24,8 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/.png",
-                            "char/169/2.png"], type: "base" }
+                { srcList: ["char/169/2.jpg",
+                            "char/169/.jpg"], type: "base" }
             ]
         },
         // 普通可攻略男主 male
@@ -38,8 +38,8 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/.png",
-                            "char/169/2.png"], type: "base" }
+                { srcList: ["char/169/2.jpg",
+                            "char/169/.jpg"], type: "base" }
             ]
         },
         // 普通可攻略男主 male
@@ -52,8 +52,8 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/.png",
-                            "char/169/2.png"], type: "base" }
+                { srcList: ["char/169/2.jpg",
+                            "char/169/.jpg"], type: "base" }
             ]
         },
         // 普通可攻略男主 male
@@ -66,8 +66,8 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/.png",
-                            "char/169/2.png"], type: "base" }
+                { srcList: ["char/169/2.jpg",
+                            "char/169/.jpg"], type: "base" }
             ]
         },
         // 普通可攻略男主 male
@@ -80,8 +80,8 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/.png",
-                            "char/169/2.png"], type: "base" }
+                { srcList: ["char/169/2.jpg",
+                            "char/169/.jpg"], type: "base" }
             ]
         },
         // 普通可攻略男主 male
@@ -94,13 +94,224 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/.png",
-                            "char/169/2.png"], type: "base" }
+                { srcList: ["char/169/2.jpg",
+                            "char/169/.jpg"], type: "base" }
+            ]
+        },
+        // 普通可攻略男主 male
+        {
+            id: "g169_m06",
+            name: "男主5",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: false,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/169/2.jpg",
+                            "char/169/.jpg"], type: "base" }
+            ]
+        },
+        // 普通可攻略男主 male
+        {
+            id: "g169_m07",
+            name: "男主5",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: false,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/169/2.jpg",
+                            "char/169/.jpg"], type: "base" }
+            ]
+        },
+        // 普通可攻略男主 male
+        {
+            id: "g169_m08",
+            name: "男主5",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: false,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/169/2.jpg",
+                            "char/169/.jpg"], type: "base" }
             ]
         },
         // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
         {
             id: "g169_s01",
+            name: "配角",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/169/.png"], type: "base" }
+            ]
+        },
+        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        {
+            id: "g169_s02",
+            name: "配角",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/169/.png"], type: "base" }
+            ]
+        },
+        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        {
+            id: "g169_s03",
+            name: "配角",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/169/.png"], type: "base" }
+            ]
+        },
+        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        {
+            id: "g169_s04",
+            name: "配角",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/169/.png"], type: "base" }
+            ]
+        },
+        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        {
+            id: "g169_s05",
+            name: "配角",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/169/.png"], type: "base" }
+            ]
+        },
+        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        {
+            id: "g169_s06",
+            name: "配角",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/169/.png"], type: "base" }
+            ]
+        },
+        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        {
+            id: "g169_s07",
+            name: "配角",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/169/.png"], type: "base" }
+            ]
+        },
+        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        {
+            id: "g169_s08",
+            name: "配角",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/169/.png"], type: "base" }
+            ]
+        },
+        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        {
+            id: "g169_s09",
+            name: "配角",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/169/.png"], type: "base" }
+            ]
+        },
+        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        {
+            id: "g169_s10",
+            name: "配角",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/169/.png"], type: "base" }
+            ]
+        },
+        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        {
+            id: "g169_s11",
+            name: "配角",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/169/.png"], type: "base" }
+            ]
+        },
+        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        {
+            id: "g169_s12",
+            name: "配角",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/169/.png"], type: "base" }
+            ]
+        },
+        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        {
+            id: "g169_s13",
+            name: "配角",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/169/.png"], type: "base" }
+            ]
+        },
+        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        {
+            id: "g169_s14",
             name: "配角",
             gender: "male",
             isHidden: false,
