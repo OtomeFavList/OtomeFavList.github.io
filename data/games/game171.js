@@ -3,205 +3,223 @@
 const gameData = {
     id: "game171", // 全局唯一ID，不可重复，如 game001
     name: "遙かなる時空の中で2",
-    year: "20",
+    year: "2006",
     publisher: ["KOEI"],
     cnStudio: "暂无",
     writer: [
-        {name:"加藤正人", lang:"zh"},
-        {name:"日文编剧", lang:"ja"},
-        {name:"英文编剧", lang:"en"}
+        {name:"加藤正人", lang:"zh"}
     ],
     art: [
-        {name:"水野十子", lang:"zh"},
-        {name:"日文原画", lang:"ja"},
-        {name:"英文原画", lang:"en"}
+        {name:"水野十子", lang:"zh"}
     ],
     cover: "game/171.png", // 相对路径，游戏封面
     charList: [
-        // 女主模板 female
+        // 高倉花梨
         {
-            id: "g1_f01",
-            name: "女主A",
-            hiddenName: ["隐藏真名1","隐藏真名2"],    // 补丁新增：可选，不写则无隐藏名
-            fdName: ["FD新增名1","FD新增名2"],    // 补丁新增：可选，不写则无FD名
+            id: "g171_f01",
+            name: "高倉花梨",
             gender: "female",
-            isHidden: false,    // true=隐藏角色，开关控制是否展示该角色
-            isFD: false,    // true=续作/FD新增角色，开关控制是否展示该角色
-            isSub: false,    // true=配角，开关控制是否展示该角色
-            isFdSub: false,    // true=续作/FD新增配角，开关控制是否展示该角色
+            isHidden: false,
+            isFD: false,
+            isSub: false,
+            isFdSub: false,
             images: [
-                { srcList: ["char/1/.png",
-                            "char/1/2.png"], type: "base" },      // 默认基础图，始终加载
-                { srcList: ["char/1/3.png"], type: "hidden" },     // 需要开启隐藏角色开关才展示的图片
-                { srcList: ["char/1/4.png"], type: "fd" },          // 需要开启FD开关才展示的图片
-                { srcList: ["char/1/5.png"], type: "hidden-fd" }   // 开启隐藏开关或FD开关展示的图片
+                { srcList: ["char/171/Karin.png"], type: "base" }
             ]
         },
-        // CP女主模板 female
+        // 彰紋
         {
-            id: "g1_f01",
-            name: "女主A",
-            hiddenName: ["隐藏真名1","隐藏真名2"],    // 补丁新增：可选，不写则无隐藏名
-            fdName: ["FD新增名1","FD新增名2"],    // 补丁新增：可选，不写则无FD名
-            gender: "female",
-            isHidden: false,    // true=隐藏角色，开关控制是否展示该角色
-            isFD: false,    // true=续作/FD新增角色，开关控制是否展示该角色
-            isSub: false,    // true=配角，开关控制是否展示该角色
-            isFdSub: false,    // true=续作/FD新增配角，开关控制是否展示该角色
-            cpOnlyFemale: true,  // 仅在CP模式作为女主出现，普通模式不显示
-            images: [
-                { srcList: ["char/1/.png",
-                            "char/1/2.png"], type: "base" },      // 默认基础图，始终加载
-                { srcList: ["char/1/3.png"], type: "hidden" },     // 需要开启隐藏角色开关才展示的图片
-                { srcList: ["char/1/4.png"], type: "fd" },          // 需要开启FD开关才展示的图片
-                { srcList: ["char/1/5.png"], type: "hidden-fd" }   // 开启隐藏开关或FD开关展示的图片
-            ]
-        },
-        // 普通可攻略男主 male
-        {
-            id: "g1_m01",
-            name: "男主1",
-            hiddenName: ["隐藏真名1","隐藏真名2"],    // 补丁新增：可选，不写则无隐藏名
-            fdName: ["FD新增名1","FD新增名2"],    // 补丁新增：可选，不写则无FD名
+            id: "g171_m01",
+            name: "彰紋",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/1/.png",
-                            "char/1/2.png"], type: "base" },
-                { srcList: ["char/1/3.png"], type: "hidden" },
-                { srcList: ["char/1/4.png"], type: "fd" },
-                { srcList: ["char/1/5.png"], type: "hidden-fd" }
+                { srcList: ["char/171/Akifumi.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // アクラム
         {
-            id: "g1_m02",
-            name: "男主2",
+            id: "g171_m02",
+            name: "アクラム",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/1/.png",
-                            "char/1/2.png"], type: "base" },
-                { srcList: ["char/1/3.png"], type: "hidden" },
-                { srcList: ["char/1/4.png"], type: "fd" },
-                { srcList: ["char/1/5.png"], type: "hidden-fd" }
+                { srcList: ["char/171/Akram.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // 翡翠
         {
-            id: "g1_m03",
-            name: "男主3",
+            id: "g171_m03",
+            name: "翡翠",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/1/.png",
-                            "char/1/2.png"], type: "base" },
-                { srcList: ["char/1/3.png"], type: "hidden" },
-                { srcList: ["char/1/4.png"], type: "fd" },
-                { srcList: ["char/1/5.png"], type: "hidden-fd" }
+                { srcList: ["char/171/Hisu.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // イサト
         {
-            id: "g1_m04",
-            name: "男主4",
+            id: "g171_m04",
+            name: "イサト",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/1/.png",
-                            "char/1/2.png"], type: "base" },
-                { srcList: ["char/1/3.png"], type: "hidden" },
-                { srcList: ["char/1/4.png"], type: "fd" },
-                { srcList: ["char/1/5.png"], type: "hidden-fd" }
+                { srcList: ["char/171/Isato.png"], type: "base" }
             ]
         },
-        // 普通可攻略男主 male
+        // 平勝真
         {
-            id: "g1_m05",
-            name: "男主5",
+            id: "g171_m05",
+            name: "平勝真",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/1/.png",
-                            "char/1/2.png"], type: "base" },
-                { srcList: ["char/1/3.png"], type: "hidden" },
-                { srcList: ["char/1/4.png"], type: "fd" },
-                { srcList: ["char/1/5.png"], type: "hidden-fd" }
+                { srcList: ["char/171/Katsuzane.png"], type: "base" }
             ]
         },
-        // 隐藏角色（isHidden=true → 开关开启才显示整个角色卡片）
+        // 源泉水
         {
-            id: "g1_h01",
-            name: "隐藏攻略角色",
-            hiddenName: ["隐藏真名1","隐藏真名2"],    // 补丁新增：可选，不写则无隐藏名
-            fdName: ["FD新增名1","FD新增名2"],    // 补丁新增：可选，不写则无FD名
+            id: "g171_m06",
+            name: "源泉水",
             gender: "male",
-            isHidden: true,
+            isHidden: false,
             isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/1/.png"], type: "base" }
+                { srcList: ["char/171/Motomi.png"], type: "base" }
             ]
         },
-        // 续作FD限定角色（isFD=true → FD开关开启才显示整个角色卡片）
+        // 安倍泰継
         {
-            id: "g1_fd01",
-            name: "续作FD新增角色",
-            hiddenName: ["隐藏真名1","隐藏真名2"],    // 补丁新增：可选，不写则无隐藏名
-            fdName: ["FD新增名1","FD新增名2"],    // 补丁新增：可选，不写则无FD名
+            id: "g171_m07",
+            name: "安倍泰継",
             gender: "male",
             isHidden: false,
-            isFD: true,
+            isFD: false,
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/1/.png"], type: "base" }
-            
+                { srcList: ["char/171/Yasutsugu..png"], type: "base" }
+            ]
         },
-        // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
+        // 源頼忠
         {
-            id: "g1_s01",
-            name: "配角",
-            hiddenName: ["隐藏真名1","隐藏真名2"],    // 补丁新增：可选，不写则无隐藏名
-            fdName: ["FD新增名1","FD新增名2"],    // 补丁新增：可选，不写则无FD名
+            id: "g171_m08",
+            name: "源頼忠",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: false,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/171/Yoritada.png"], type: "base" }
+            ]
+        },
+        // 藤原幸鷹
+        {
+            id: "g171_m09",
+            name: "藤原幸鷹",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: false,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/171/Yukitaka.png"], type: "base" }
+            ]
+        },
+        // 平千歳
+        {
+            id: "g171_s01",
+            name: "平千歳",
             gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/1/.png"], type: "base" }
+                { srcList: ["char/171/Chitose.png"], type: "base" }
             ]
         },
-        // 续作/FD次要角色（isFdSub=true → 开关开启才显示整个角色卡片）
+        // 和仁
         {
-            id: "g1_fs01",
-            name: "配角",
-            hiddenName: ["隐藏真名1","隐藏真名2"],    // 补丁新增：可选，不写则无隐藏名
-            fdName: ["FD新增名1","FD新增名2"],    // 补丁新增：可选，不写则无FD名
+            id: "g171_s02",
+            name: "和仁",
             gender: "male",
             isHidden: false,
             isFD: false,
-            isSub: false,
-            isFdSub: true,
+            isSub: true,
+            isFdSub: false,
             images: [
-                { srcList: ["char/1/.png"], type: "base" }
+                { srcList: ["char/171/Kazuhito.png"], type: "base" }
+            ]
+        },
+        // 藤原深苑
+        {
+            id: "g171_s03",
+            name: "藤原深苑",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/171/Misono.png"], type: "base" }
+            ]
+        },
+        // シリン
+        {
+            id: "g171_s04",
+            name: "シリン",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/171/Shirin.png"], type: "base" }
+            ]
+        },
+        // 源時朝
+        {
+            id: "g171_s05",
+            name: "源時朝",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/171/Tokitomo.png"], type: "base" }
+            ]
+        },
+        // 藤原紫
+        {
+            id: "g171_s06",
+            name: "藤原紫",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/171/Yukari.png"], type: "base" }
             ]
         }
     ]
