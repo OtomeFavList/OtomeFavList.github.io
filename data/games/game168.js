@@ -172,7 +172,7 @@ const gameData = {
             isFdSub: false,
             images: [
                 { srcList: ["char/168/Rindou.jpg"], type: "base" }
-            
+            ]
         },
         // 桐生祟
         {
@@ -185,7 +185,7 @@ const gameData = {
             isFdSub: false,
             images: [
                 { srcList: ["char/168/Sou.jpg"], type: "base" }
-            
+            ]
         },
         // 白虎
         {
