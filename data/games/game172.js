@@ -163,7 +163,7 @@ const gameData = {
             isFdSub: false,
             images: [
                 { srcList: ["char/172/Suefumi.png"], type: "base" }
-            
+            ]
         },
         // 藤姫
         {
