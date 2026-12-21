@@ -24,7 +24,7 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/171/Karin.png"], type: "base" }
+                { srcList: ["char/171/Karin.jpg"], type: "base" }
             ]
         },
         // 彰紋
@@ -115,7 +115,7 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/171/Yasutsugu..png"], type: "base" }
+                { srcList: ["char/171/Yasutsugu.png"], type: "base" }
             ]
         },
         // 源頼忠
