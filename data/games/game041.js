@@ -4,7 +4,7 @@ const gameData = {
     id: "game041", // 全局唯一ID，不可重复
     name: "B-PROJECT 流星＊幻想曲",
     year: "2024",
-    publisher: ["MAGES."],
+    publisher: ["LOVE&ART","MAGES."],
     cnStudio: "GSE",
     writer: [
         {name:"午後ねむる", lang:"zh"}
