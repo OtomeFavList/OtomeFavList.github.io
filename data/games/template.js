@@ -176,7 +176,7 @@ const gameData = {
             isFdSub: false,
             images: [
                 { srcList: ["char/1/.png"], type: "base" }
-            
+            ]
         },
         // 次要角色（isSub=true → 开关开启才显示整个角色卡片）
         {
