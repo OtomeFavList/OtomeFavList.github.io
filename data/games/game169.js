@@ -3,7 +3,7 @@
 const gameData = {
     id: "game169", // 全局唯一ID，不可重复，如 game001
     name: "遙かなる時空の中で4",
-    year: "2008",
+    year: "2010",
     publisher: ["KOEI"],
     cnStudio: "暂无",
     writer: [
