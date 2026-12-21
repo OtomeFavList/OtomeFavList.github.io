@@ -4,7 +4,7 @@ const gameData = {
     id: "game174", // 全局唯一ID，不可重复，如 game001
     name: "陰キャラブコメ",
     year: "2025",
-    publisher: ["じょせふ","Phoenixx Inc."],
+    publisher: ["じょせふ"],
     cnStudio: "暂无",
     writer: [
         {name:"じょせふ", lang:"ja"}
