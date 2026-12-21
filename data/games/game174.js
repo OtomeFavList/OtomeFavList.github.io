@@ -38,7 +38,7 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/174/Ash.png"], type: "base" }
+                { srcList: ["char/174/Ash.jpg"], type: "base" }
             ]
         },
         // だいだい
@@ -51,7 +51,7 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/174/Daidai.png"], type: "base" }
+                { srcList: ["char/174/Daidai.jpg"], type: "base" }
             ]
         },
         // 西村陽日
@@ -64,7 +64,7 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/174/Haruhi.png"], type: "base" }
+                { srcList: ["char/174/Haruhi.jpg"], type: "base" }
             ]
         },
         // 番井孝人
@@ -77,7 +77,7 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/174/Kouto.png"], type: "base" }
+                { srcList: ["char/174/Kouto.jpg"], type: "base" }
             ]
         },
         // タカヒト
@@ -90,7 +90,7 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/174/Takahito.png"], type: "base" }
+                { srcList: ["char/174/Takahito.jpg"], type: "base" }
             ]
         }
     ]
