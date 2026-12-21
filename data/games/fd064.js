@@ -12,7 +12,7 @@ const gameData = {
     art: [
         {name:"水野十子", lang:"zh"}
     ],
-    cover: "game/fd064.jpg",
+    cover: "game/fd064.png",
     baseGameId: "game170"
 };
 export { gameData };
