@@ -150,7 +150,7 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/Ashiyuki.png"], type: "base" }
+                { srcList: ["char/169/Ashiyuki.jpg"], type: "base" }
             ]
         },
         // 大伴道臣
@@ -163,7 +163,7 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/Doushin.png"], type: "base" }
+                { srcList: ["char/169/Doushin.jpg"], type: "base" }
             ]
         },
         // エイカ
@@ -176,7 +176,7 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/Eiga.png"], type: "base" }
+                { srcList: ["char/169/Eiga.jpg"], type: "base" }
             ]
         },
         // 一ノ姫
@@ -189,7 +189,7 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/Ino.png"], type: "base" }
+                { srcList: ["char/169/Ino.jpg"], type: "base" }
             ]
         },
         // 狭井君
@@ -202,7 +202,7 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/Itsuki.png"], type: "base" }
+                { srcList: ["char/169/Itsuki.jpg"], type: "base" }
             ]
         },
         // 岩長姬
@@ -215,7 +215,7 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/Iwanaga.png"], type: "base" }
+                { srcList: ["char/169/Iwanaga.jpg"], type: "base" }
             ]
         },
         // カニガネ
@@ -228,7 +228,7 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/Kanigane.png"], type: "base" }
+                { srcList: ["char/169/Kanigane.jpg"], type: "base" }
             ]
         },
         // 皇
@@ -241,7 +241,7 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/Kou.png"], type: "base" }
+                { srcList: ["char/169/Kou.jpg"], type: "base" }
             ]
         },
         // ムドガラ
@@ -254,7 +254,7 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/Mudogara.png"], type: "base" }
+                { srcList: ["char/169/Mudogara.jpg"], type: "base" }
             ]
         },
         // ナーサティヤ
@@ -267,7 +267,7 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/Nasateya.png"], type: "base" }
+                { srcList: ["char/169/Nasateya.jpg"], type: "base" }
             ]
         },
         // レヴァンタ
@@ -280,7 +280,7 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/Rewanta.png"], type: "base" }
+                { srcList: ["char/169/Rewanta.jpg"], type: "base" }
             ]
         },
         // リブ
@@ -293,7 +293,7 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/Ribu.png"], type: "base" }
+                { srcList: ["char/169/Ribu.jpg"], type: "base" }
             ]
         },
         // シャニ
@@ -306,7 +306,7 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/Shani.png"], type: "base" }
+                { srcList: ["char/169/Shani.jpg"], type: "base" }
             ]
         },
         // 夕霧
@@ -319,7 +319,7 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/169/Yuugiri.png"], type: "base" }
+                { srcList: ["char/169/Yuugiri.jpg"], type: "base" }
             ]
         }
     ]
