@@ -42,7 +42,7 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/173/Crier.png"], type: "base" }
+                { srcList: ["char/173/Avengers.png"], type: "base" }
             ]
         },
         // アルノー
