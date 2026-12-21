@@ -24,7 +24,7 @@ const gameData = {
             isSub: false,
             isFdSub: false,
             images: [
-                { srcList: ["char/172/Akane.png"], type: "base" }
+                { srcList: ["char/172/Akane.jpg"], type: "base" }
             ]
         },
         // アクラム
