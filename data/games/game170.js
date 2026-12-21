@@ -25,13 +25,13 @@ const gameData = {
             isFdSub: false,
             images: [
                 { srcList: ["char/170/Nozomi.jpg",
-                            "char/170/Nozomi.png"], type: "base" },
+                            "char/170/Nozomi2.png"], type: "base" },
             ]
         },
         // 平敦盛
         {
             id: "g170_m01",
-            name: "平敦盛1",
+            name: "平敦盛",
             gender: "male",
             isHidden: false,
             isFD: false,
@@ -285,7 +285,7 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/170/Hidehira.jpg"], type: "base" }
+                { srcList: ["char/170/Hidehira.png"], type: "base" }
             ]
         },
         // 平の六代
