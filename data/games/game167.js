@@ -145,7 +145,7 @@ const gameData = {
             isFdSub: false,
             images: [
                 { srcList: ["char/167/Man.png"], type: "base" }
-            
+            ]
         },
         // 藤堂尚哉
         {
@@ -158,7 +158,7 @@ const gameData = {
             isFdSub: false,
             images: [
                 { srcList: ["char/167/Naoya.png"], type: "base" }
-            
+            ]
         },
         // 駒野千代
         {
