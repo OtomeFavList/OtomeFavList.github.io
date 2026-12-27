@@ -237,6 +237,19 @@ const gameData = {
             images: [
                 { srcList: ["char/011/Yoshinaka.jpg"], type: "base" }
             ]
+        },
+        // 平徳子
+        {
+            id: "g011_s09,
+            name: "平徳子",
+            gender: "female",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/011/Yoshinaka.jpg"], type: "base" }
+            ]
         }
     ]
 };
