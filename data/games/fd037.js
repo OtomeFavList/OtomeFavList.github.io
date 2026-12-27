@@ -1,4 +1,4 @@
-onst gameData = {
+const gameData = {
     id: "fd037",
     name: "茉莉花之炯 天命华烛传",
     year: "2026",
