@@ -73,7 +73,7 @@ const gameData = {
         {
             id: "g017_s01",
             name: "艾莉卡",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -86,7 +86,7 @@ const gameData = {
         {
             id: "g017_s02",
             name: "由莉亚",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -99,7 +99,7 @@ const gameData = {
         {
             id: "g017_s03",
             name: "奥莉维亚",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -119,6 +119,19 @@ const gameData = {
             isFdSub: false,
             images: [
                 { srcList: ["char/017/Robin.jpg"], type: "base" }
+            ]
+        },
+        // 蕾依
+        {
+            id: "g017_s05",
+            name: "蕾依",
+            gender: "female",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/017/Rain.jpg"], type: "base" }
             ]
         }
     ]
