@@ -50,7 +50,7 @@ const gameData = {
             gender: "female",
             isHidden: false,    // true=隐藏角色，开关控制是否展示该角色
             isFD: false,    // true=续作/FD新增角色，开关控制是否展示该角色
-            isSub: false,    // true=配角，开关控制是否展示该角色
+            isSub: true,    // true=配角，开关控制是否展示该角色
             isFdSub: false,    // true=续作/FD新增配角，开关控制是否展示该角色
             cpOnlyFemale: true,  // 仅在CP模式作为女主出现，普通模式不显示
             images: [
