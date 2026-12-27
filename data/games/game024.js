@@ -157,7 +157,7 @@ const gameData = {
         {
             id: "g024_s01",
             name: "石见枫",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
