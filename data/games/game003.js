@@ -201,7 +201,7 @@ const gameData = {
         {
             id: "g003_s10",
             name: "缇塔妮亚",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -213,7 +213,7 @@ const gameData = {
         {
             id: "g003_s11",
             name: "温尼亚",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
