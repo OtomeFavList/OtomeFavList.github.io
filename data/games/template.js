@@ -43,7 +43,7 @@ const gameData = {
         },
         // CP女主模板 female
         {
-            id: "g1_f01",
+            id: "g1_cf01",
             name: "女主A",
             hiddenName: ["隐藏真名1","隐藏真名2"],    // 补丁新增：可选，不写则无隐藏名
             fdName: ["FD新增名1","FD新增名2"],    // 补丁新增：可选，不写则无FD名
