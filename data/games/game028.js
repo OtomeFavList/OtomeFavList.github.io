@@ -135,7 +135,7 @@ const gameData = {
         {
             id: "g028_s01",
             name: "江川千富",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -148,7 +148,7 @@ const gameData = {
         {
             id: "g028_s02",
             name: "伊村千代子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -187,7 +187,7 @@ const gameData = {
         {
             id: "g028_s05",
             name: "有吉文子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -200,7 +200,7 @@ const gameData = {
         {
             id: "g028_s06",
             name: "澄田佐奈枝",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -213,7 +213,7 @@ const gameData = {
         {
             id: "g028_s07",
             name: "家寿田静子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -226,7 +226,7 @@ const gameData = {
         {
             id: "g028_s08",
             name: "杉村多惠",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -239,7 +239,7 @@ const gameData = {
         {
             id: "g028_s09",
             name: "本条院登喜",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -252,7 +252,7 @@ const gameData = {
         {
             id: "g028_s10",
             name: "佐伯由",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -278,7 +278,7 @@ const gameData = {
         {
             id: "g028_fs02",
             name: "芦田加与子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: false,
