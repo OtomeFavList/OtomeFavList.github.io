@@ -1,6 +1,6 @@
 // data/games/game038.js
 // ✅已核对信息
-// ℹ️续作内容未汉化
+// ℹ️部分配角名未校对
 const gameData = {
     id: "game038", // 全局唯一ID，不可重复
     name: "茉莉花之炯 天命胤异传",
@@ -281,10 +281,10 @@ const gameData = {
                             "char/038/Ourei2.png"], type: "base" }
             ]
         },
-        // 緑蓉
+        // 绿蓉
         {
             id: "g038_fs03",
-            name: "緑蓉",
+            name: "绿蓉",
             gender: "male",
             isHidden: false,
             isFD: false,
