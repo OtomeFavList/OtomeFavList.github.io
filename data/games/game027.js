@@ -111,7 +111,7 @@ const gameData = {
         {
             id: "g027_s01",
             name: "MINE",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -138,7 +138,7 @@ const gameData = {
         {
             id: "g027_s03",
             name: "RIKA",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -151,7 +151,7 @@ const gameData = {
         {
             id: "g027_s04",
             name: "SAWA",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
