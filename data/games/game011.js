@@ -248,7 +248,7 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/011/Yoshinaka.jpg"], type: "base" }
+                { srcList: ["char/011/Tokuko.jpg"], type: "base" }
             ]
         }
     ]
