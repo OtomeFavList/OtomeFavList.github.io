@@ -112,6 +112,84 @@ const gameData = {
             images: [
                 { srcList: ["char/020/Touya.jpg"], type: "base" }
             ]
+        },
+        // 巴鲁
+        {
+            id: "g020_s01",
+            name: "巴鲁",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/020/Baru.jpg"], type: "base" }
+            ]
+        },
+        // 艾鲁斯
+        {
+            id: "g020_s02",
+            name: "艾鲁斯",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/020/Else.jpg"], type: "base" }
+            ]
+        },
+        // 奥里
+        {
+            id: "g020_s03",
+            name: "奥里",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/020/Oori.jpg"], type: "base" }
+            ]
+        },
+        // 奥特
+        {
+            id: "g020_s04",
+            name: "奥特",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/020/Orute.jpg"], type: "base" }
+            ]
+        },
+        // 莎拉娜
+        {
+            id: "g020_s05",
+            name: "莎拉娜",
+            gender: "female",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/020/Salaana.jpg"], type: "base" }
+            ]
+        },
+        // 夏露
+        {
+            id: "g020_s06",
+            name: "夏露",
+            gender: "female",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/020/Sharu.jpg"], type: "base" }
+            ]
         }
     ]
 };
