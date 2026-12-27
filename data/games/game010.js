@@ -127,7 +127,7 @@ const gameData = {
         {
             id: "g010_s03",
             name: "柾小瑠璃",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -211,7 +211,7 @@ const gameData = {
         {
             id: "g010_s10",
             name: "四木沼蔷子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -247,7 +247,7 @@ const gameData = {
         {
             id: "g010_s13",
             name: "朱鹭宫刊",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -283,7 +283,7 @@ const gameData = {
         {
             id: "g010_fs01",
             name: "小原秋沙",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: false,
@@ -296,7 +296,7 @@ const gameData = {
         {
             id: "g010_fs02",
             name: "風見千鳥",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: false,
@@ -322,7 +322,7 @@ const gameData = {
         {
             id: "g010_fs04",
             name: "錐合蓮",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: false,
