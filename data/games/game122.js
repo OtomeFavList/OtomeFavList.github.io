@@ -32,6 +32,33 @@ const gameData = {
                             "char/122/Oscar2.jpg"], type: "base" },      // 默认基础图，始终加载
             ]
         },
+        // 有栖川マリ
+        {
+            id: "g122_f02",
+            name: "有栖川マリ",
+            gender: "female",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            cpOnlyFemale: true,
+            images: [
+                { srcList: ["char/122/Mari.jpg"], type: "base" },
+            ]
+        },
+        // 真輝望
+        {
+            id: "g122_f03",
+            name: "真輝望",
+            gender: "female",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            cpOnlyFemale: true,
+            images: [
+                { srcList: ["char/122/Maki.jpg",
+                            "char/122/Maki2.jpg"], type: "base" },
+            ]
+        },
         // 衛藤晶
         {
             id: "g122_m01",
@@ -66,7 +93,6 @@ const gameData = {
             isHidden: false,
             isFD: false,
             isSub: false,
-            cpOnlyFemale: true,
             images: [
                 { srcList: ["char/122/Maki.jpg",
                             "char/122/Maki2.jpg"], type: "base" },
@@ -210,7 +236,6 @@ const gameData = {
             isFD: false,
             isSub: true,
             isFdSub: false,
-            cpOnlyFemale: true,
             images: [
                 { srcList: ["char/122/Mari.jpg"], type: "base" }
             ]
