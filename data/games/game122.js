@@ -17,19 +17,33 @@ const gameData = {
     art: [
         {name:"東狐もず", lang:"zh"}
     ],
-    cover: "game/122.jpg", // 相对路径，游戏封面
+    cover: "game/122.jpg",
     charList: [
         // 山田凰寿華瑠
         {
             id: "g122_f01",
             name: "山田凰寿華瑠",
             gender: "female",
-            isHidden: false,    // true=隐藏角色，开关控制是否展示该角色
-            isFD: false,    // true=续作/FD专属角色，开关控制是否展示该角色
-            isSub: false,    // true=配角，开关控制是否展示该角色
+            isHidden: false,
+            isFD: false,
+            isSub: false,
             images: [
                 { srcList: ["char/122/Oscar.jpg",
-                            "char/122/Oscar2.jpg"], type: "base" },      // 默认基础图，始终加载
+                            "char/122/Oscar2.jpg"], type: "base" },
+            ]
+        },
+        // 真輝望
+        {
+            id: "g122_cf01",
+            name: "真輝望",
+            gender: "female",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            cpOnlyFemale: true,
+            images: [
+                { srcList: ["char/122/Maki.jpg",
+                            "char/122/Maki2.jpg"], type: "base" },
             ]
         },
         // 衛藤晶
@@ -62,7 +76,7 @@ const gameData = {
         {
             id: "g122_m03",
             name: "真輝望",
-            gender: "female",
+            gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
