@@ -137,7 +137,7 @@ const gameData = {
         {
             id: "g008_s02",
             name: "刀镞附",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -173,7 +173,7 @@ const gameData = {
         {
             id: "g008_s05",
             name: "服部半藏",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -233,7 +233,7 @@ const gameData = {
         {
             id: "g008_s10",
             name: "斑",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -257,7 +257,7 @@ const gameData = {
         {
             id: "g008_s12",
             name: "七重",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -269,7 +269,7 @@ const gameData = {
         {
             id: "g008_s13",
             name: "阿松",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
