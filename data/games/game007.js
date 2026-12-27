@@ -129,7 +129,7 @@ const gameData = {
         {
             id: "g007_s01",
             name: "HANA",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -201,7 +201,7 @@ const gameData = {
         {
             id: "g007_s07",
             name: "向井绘里子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -225,7 +225,7 @@ const gameData = {
         {
             id: "g007_s09",
             name: "樱川寿",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -297,7 +297,7 @@ const gameData = {
         {
             id: "g007_s15",
             name: "菅原理香",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -309,7 +309,7 @@ const gameData = {
         {
             id: "g007_s16",
             name: "宇野铃音",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -333,7 +333,7 @@ const gameData = {
         {
             id: "g007_fs01",
             name: "染谷友香",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: false,
