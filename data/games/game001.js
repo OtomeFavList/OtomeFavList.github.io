@@ -26,58 +26,6 @@ const gameData = {
                             "char/001/Liliana2.jpg"], type: "base" }
             ]
         },
-        // 艾琳娜·克罗切
-        {
-            id: "g001_cf01",
-            name: "艾琳娜·克罗切",
-            gender: "male",
-            isHidden: false,
-            isFD: false,
-            isSub: true,
-            cpOnlyFemale: true,
-            images: [
-                { srcList: ["char/001/Elena.jpg"], type: "base" }
-            ]
-        },
-        // 茱莉亚·切斯缇
-        {
-            id: "g001_cf02",
-            name: "茱莉亚·切斯缇",
-            gender: "male",
-            isHidden: false,
-            isFD: false,
-            isSub: true,
-            cpOnlyFemale: true,
-            images: [
-                { srcList: ["char/001/Giulia.jpg"], type: "base" }
-            ]
-        },
-        // 兰
-        {
-            id: "g001_cf03",
-            name: "兰",
-            gender: "male",
-            isHidden: false,
-            isFD: false,
-            isSub: true,
-            cpOnlyFemale: true,
-            images: [
-                { srcList: ["char/001/Lan.jpg"], type: "base" }
-            ]
-        },
-        // 苏菲亚
-        {
-            id: "g001_s13",
-            name: "苏菲亚",
-            gender: "male",
-            isHidden: false,
-            isFD: false,
-            isSub: true,
-            cpOnlyFemale: true,
-            images: [
-                { srcList: ["char/001/Sofia.jpg"], type: "base" }
-            ]
-        },
         // 但丁·法尔宗
         {
             id: "g001_m01",
@@ -163,7 +111,7 @@ const gameData = {
         {
             id: "g001_s01",
             name: "艾琳娜·克罗切",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -199,7 +147,7 @@ const gameData = {
         {
             id: "g001_s04",
             name: "茱莉亚·切斯缇",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -223,7 +171,7 @@ const gameData = {
         {
             id: "g001_s06",
             name: "兰",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -307,7 +255,7 @@ const gameData = {
         {
             id: "g001_s13",
             name: "苏菲亚",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
