@@ -201,7 +201,7 @@ const gameData = {
             id: "g018_s01",
             name: "艾因",
             hiddenName: ["爱音"],
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -253,7 +253,7 @@ const gameData = {
         {
             id: "g018_s05",
             name: "加贺见和叶",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -279,7 +279,7 @@ const gameData = {
         {
             id: "g018_s07",
             name: "徒徒枝凪沙",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
