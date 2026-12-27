@@ -131,7 +131,7 @@ const gameData = {
         {
             id: "g006_s02",
             name: "卡梅莉亚",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -202,7 +202,7 @@ const gameData = {
         {
             id: "g006_s07",
             name: "茱莉叶",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -286,7 +286,7 @@ const gameData = {
         {
             id: "g006_s13",
             name: "珠蓝大姐",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -374,7 +374,7 @@ const gameData = {
         {
             id: "g006_fs05",
             name: "閑紅",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: false,
@@ -404,7 +404,7 @@ const gameData = {
         {
             id: "g006_fs07",
             name: "灯杜",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: false,
