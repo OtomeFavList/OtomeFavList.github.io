@@ -34,7 +34,7 @@ const gameData = {
         },
         // 有栖川マリ
         {
-            id: "g122_f02",
+            id: "g122_cf01",
             name: "有栖川マリ",
             gender: "female",
             isHidden: false,
@@ -47,7 +47,7 @@ const gameData = {
         },
         // 真輝望
         {
-            id: "g122_f03",
+            id: "g122_cf02",
             name: "真輝望",
             gender: "female",
             isHidden: false,
