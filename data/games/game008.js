@@ -125,7 +125,7 @@ const gameData = {
         {
             id: "g008_s01",
             name: "鹭原京濑",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
