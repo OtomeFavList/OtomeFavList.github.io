@@ -1,5 +1,5 @@
 // data/games/game020.js
-// ✅已核对信息
+// ℹ️部分配角名未校对
 const gameData = {
     id: "game020",
     name: "不可逾越的红花 ~双月~",
