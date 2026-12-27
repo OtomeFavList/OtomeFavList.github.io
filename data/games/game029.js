@@ -201,7 +201,7 @@ const gameData = {
         {
             id: "g029_s05",
             name: "米丝蒂",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -214,7 +214,7 @@ const gameData = {
         {
             id: "g029_s06",
             name: "美羽",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -242,7 +242,7 @@ const gameData = {
         {
             id: "g029_s08",
             name: "奈津菜",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
