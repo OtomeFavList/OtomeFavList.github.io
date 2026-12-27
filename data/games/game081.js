@@ -1,11 +1,11 @@
 // ✅已核对信息
-// ℹ️未官中，官中发售后需要修改：游戏名、发售年份、汉化厂商、封面图、info图、角色名
+// ℹ️配角名未校对
 const gameData = {
     id: "game081", // 全局唯一ID，不可重复，如 game001
-    name: "トラブル·マギア ~訳アリ少女は未来を勝ち取るために異国の魔法学校へ留学します~",
-    year: "2024",
+    name: "魔法奇遇 ~有苦衷的少女为赢取未来前往异国魔法学校留学~",
+    year: "2026",
     publisher: ["Otomate"],
-    cnStudio: "暂无",
+    cnStudio: "JSD",
     writer: [
         {name:"夏野景", lang:"zh"}
     ],
@@ -14,10 +14,10 @@ const gameData = {
     ],
     cover: "game/081.jpg",
     charList: [
-        // ルチア·ユエン
+        // 露西亚·袁
         {
             id: "g081_f01",
-            name: "ルチア·ユエン",
+            name: "露西亚·袁",
             gender: "female",
             isHidden: false,
             isFD: false,
@@ -34,10 +34,10 @@ const gameData = {
                             "char/081/Lucia10.png"], type: "base" },
             ]
         },
-        // アレクセイ·エルディール
+        // 阿列克谢·艾迪尔
         {
             id: "g081_m01",
-            name: "アレクセイ·エルディール",
+            name: "阿列克谢·艾迪尔",
             gender: "male",
             isHidden: false,
             isFD: false,
@@ -54,10 +54,10 @@ const gameData = {
                             "char/081/Alexei10.png"], type: "base" },
             ]
         },
-        // イザヤ·クライン
+        // 伊萨亚·克莱因
         {
             id: "g081_m02",
-            name: "イザヤ·クライン",
+            name: "伊萨亚·克莱因",
             gender: "male",
             isHidden: false,
             isFD: false,
@@ -74,10 +74,10 @@ const gameData = {
                             "char/081/Isaiah10.png"], type: "base" },
             ]
         },
-        // ラルス·クロッツ
+        // 拉尔斯·克洛茨
         {
             id: "g081_m03",
-            name: "ラルス·クロッツ",
+            name: "拉尔斯·克洛茨",
             gender: "male",
             isHidden: false,
             isFD: false,
@@ -94,10 +94,10 @@ const gameData = {
                             "char/081/Lars10.png"], type: "base" },
             ]
         },
-        // リカルド·サンテ
+        // 里卡多·桑特
         {
             id: "g081_m04",
-            name: "リカルド·サンテ",
+            name: "里卡多·桑特",
             gender: "male",
             isHidden: false,
             isFD: false,
@@ -114,10 +114,10 @@ const gameData = {
                             "char/081/Ricardo10.png"], type: "base" },
             ]
         },
-        // シオン·カルド
+        // 席昂·卡尔多
         {
             id: "g081_m05",
-            name: "シオン·カルド",
+            name: "席昂·卡尔多",
             gender: "male",
             isHidden: false,
             isFD: false,
