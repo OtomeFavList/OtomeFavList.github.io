@@ -153,6 +153,19 @@ const gameData = {
                             "char/022/Tomose3.jpg",
                             "char/022/Tomose4.jpg"], type: "base" }
             ]
+        },
+        // 导演
+        {
+            id: "g022_s01",
+            name: "导演",
+            gender: "male",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            images: [
+                { srcList: ["char/022/Director.jpg"], type: "base" }
+            ]
         }
     ]
 };
