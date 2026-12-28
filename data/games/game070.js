@@ -143,7 +143,7 @@ const gameData = {
         {
             id: "g070_s05",
             name: "须沙野祐亚",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
