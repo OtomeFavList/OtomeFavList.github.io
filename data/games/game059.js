@@ -388,7 +388,7 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/059/Sui.jpg"], type: "base" }
+                { srcList: ["char/059/Sumi.jpg"], type: "base" }
             ]
         },
         // 狸惠
@@ -502,7 +502,7 @@ const gameData = {
         {
             id: "g059_fs03",
             name: "千織",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: false,
@@ -567,7 +567,7 @@ const gameData = {
         {
             id: "g059_fs08",
             name: "万理",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: false,
@@ -606,7 +606,7 @@ const gameData = {
         {
             id: "g059_fs11",
             name: "おたきさん",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: false,
@@ -619,7 +619,7 @@ const gameData = {
         {
             id: "g059_fs12",
             name: "りり",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: false,
@@ -645,7 +645,7 @@ const gameData = {
         {
             id: "g059_fs14",
             name: "汐音",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: false,
