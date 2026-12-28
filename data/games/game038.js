@@ -171,7 +171,7 @@ const gameData = {
         {
             id: "g038_s02",
             name: "巴敖",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -200,7 +200,7 @@ const gameData = {
         {
             id: "g038_s04",
             name: "丽穹",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -228,7 +228,7 @@ const gameData = {
         {
             id: "g038_s06",
             name: "小蝶",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -285,7 +285,7 @@ const gameData = {
         {
             id: "g038_fs03",
             name: "绿蓉",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: false,
