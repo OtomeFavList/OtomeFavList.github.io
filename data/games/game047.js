@@ -105,7 +105,7 @@ const gameData = {
         {
             id: "g047_s02",
             name: "葵",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -209,7 +209,7 @@ const gameData = {
         {
             id: "g047_s10",
             name: "寿寿音",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -263,9 +263,9 @@ const gameData = {
             name: "柊",
             gender: "male",
             isHidden: false,
-            isFD: false,
+            isFD: true,
             isSub: false,
-            isFdSub: true,
+            isFdSub: false,
             images: [
                 { srcList: ["char/047/Hiiragi.jpg"], type: "base" }
             ]
@@ -274,7 +274,7 @@ const gameData = {
         {
             id: "g047_fs02",
             name: "氷雨",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: false,
@@ -315,7 +315,7 @@ const gameData = {
             name: "石蕗",
             gender: "male",
             isHidden: false,
-            isFD: false,
+            isFD: true,
             isSub: true,
             isFdSub: false,
             images: [
