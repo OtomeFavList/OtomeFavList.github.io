@@ -106,7 +106,7 @@ const gameData = {
         {
             id: "g046_s01",
             name: "夏洛特·佩雷斯",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -132,7 +132,7 @@ const gameData = {
         {
             id: "g046_s03",
             name: "艾芙林·米勒",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -145,7 +145,7 @@ const gameData = {
         {
             id: "g046_s04",
             name: "歌内莉尔",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -171,7 +171,7 @@ const gameData = {
         {
             id: "g046_s06",
             name: "莉莉·伯思斯坦",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -236,7 +236,7 @@ const gameData = {
         {
             id: "g046_s11",
             name: "蒂娅",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
