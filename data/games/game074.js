@@ -108,7 +108,7 @@ const gameData = {
         {
             id: "g074_m07",
             name: "玛丽亚·坎贝尔",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -122,7 +122,7 @@ const gameData = {
         {
             id: "g074_m08",
             name: "玛莉·杭特",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -136,7 +136,7 @@ const gameData = {
         {
             id: "g074_m09",
             name: "苏菲雅·阿斯喀特",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -189,7 +189,7 @@ const gameData = {
         {
             id: "g074_s04",
             name: "莉莉安娜",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
