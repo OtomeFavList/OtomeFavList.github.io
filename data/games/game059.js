@@ -199,7 +199,7 @@ const gameData = {
         {
             id: "g059_s04",
             name: "冰雨",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -278,7 +278,7 @@ const gameData = {
         {
             id: "g059_s10",
             name: "百",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -330,7 +330,7 @@ const gameData = {
         {
             id: "g059_s14",
             name: "狭雾",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -356,7 +356,7 @@ const gameData = {
         {
             id: "g059_s16",
             name: "樱",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -382,7 +382,7 @@ const gameData = {
         {
             id: "g059_s18",
             name: "朱音堇",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -395,7 +395,7 @@ const gameData = {
         {
             id: "g059_s19",
             name: "狸惠",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -580,11 +580,11 @@ const gameData = {
         {
             id: "g059_fs09",
             name: "美緒",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
-            isSub: false,
-            isFdSub: true,
+            isSub: true,
+            isFdSub: false,
             images: [
                 { srcList: ["char/059/Mio.jpg"], type: "base" }
             ]
