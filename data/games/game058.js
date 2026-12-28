@@ -159,7 +159,7 @@ const gameData = {
         {
             id: "g058_s05",
             name: "麻生夏菜子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -173,7 +173,7 @@ const gameData = {
         {
             id: "g058_s06",
             name: "上远野茉绪",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -186,7 +186,7 @@ const gameData = {
         {
             id: "g058_s07",
             name: "姬原纱那",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -199,7 +199,7 @@ const gameData = {
         {
             id: "g058_s08",
             name: "铃原香鱼",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -227,7 +227,7 @@ const gameData = {
         {
             id: "g058_s10",
             name: "月野原永久",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -255,7 +255,7 @@ const gameData = {
         {
             id: "g058_s12",
             name: "百濑百合",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
