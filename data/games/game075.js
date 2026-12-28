@@ -125,7 +125,7 @@ const gameData = {
         {
             id: "g075_s03",
             name: "格琳达·菲利斯",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
