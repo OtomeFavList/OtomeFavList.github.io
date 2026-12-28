@@ -163,7 +163,7 @@ const gameData = {
         {
             id: "g061_s02",
             name: "弥生一伽",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
