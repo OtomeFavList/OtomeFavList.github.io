@@ -130,7 +130,7 @@ const gameData = {
         {
             id: "g049_s02",
             name: "有泽梢",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
