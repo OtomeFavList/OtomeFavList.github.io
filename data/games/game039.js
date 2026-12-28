@@ -96,7 +96,7 @@ const gameData = {
         {
             id: "g039_s01",
             name: "宇贺蓟",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -161,7 +161,7 @@ const gameData = {
         {
             id: "g039_s06",
             name: "出云阿国",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -213,7 +213,7 @@ const gameData = {
         {
             id: "g039_s10",
             name: "阿七",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -226,7 +226,7 @@ const gameData = {
         {
             id: "g039_s11",
             name: "丝之比丘尼",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
