@@ -153,7 +153,7 @@ const gameData = {
         {
             id: "g043_s02",
             name: "大江奈波",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
