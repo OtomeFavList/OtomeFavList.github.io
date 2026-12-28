@@ -161,7 +161,7 @@ const gameData = {
         {
             id: "g067_s01",
             name: "母亲",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
