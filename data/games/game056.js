@@ -116,7 +116,7 @@ const gameData = {
         {
             id: "g056_s04",
             name: "艾琳·温德姆",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -155,7 +155,7 @@ const gameData = {
         {
             id: "g056_s07",
             name: "里娜莉亚·伦威克",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -194,7 +194,7 @@ const gameData = {
         {
             id: "g056_s10",
             name: "妮古拉·卡莱尔",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
