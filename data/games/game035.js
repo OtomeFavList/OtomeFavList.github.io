@@ -130,7 +130,7 @@ const gameData = {
         {
             id: "g035_s02",
             name: "卡门·范赞特",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -157,7 +157,7 @@ const gameData = {
         {
             id: "g035_s04",
             name: "艾唯·麦考德",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -170,7 +170,7 @@ const gameData = {
         {
             id: "g035_s05",
             name: "露卡·迪安德烈",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -184,7 +184,7 @@ const gameData = {
         {
             id: "g035_s06",
             name: "玛格达·埃斯皮诺萨",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -238,7 +238,7 @@ const gameData = {
         {
             id: "g035_s10",
             name: "瓦莱丽·佐伊·菲茨杰拉德",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -291,7 +291,7 @@ const gameData = {
         {
             id: "g035_fs01",
             name: "Ally",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: false,
@@ -317,7 +317,7 @@ const gameData = {
         {
             id: "g035_fs03",
             name: "Dahee",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: false,
@@ -369,7 +369,7 @@ const gameData = {
         {
             id: "g035_fs07",
             name: "Renée",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: false,
@@ -421,7 +421,7 @@ const gameData = {
         {
             id: "g035_fs11",
             name: "Yara",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: false,
