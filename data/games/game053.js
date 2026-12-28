@@ -155,7 +155,7 @@ const gameData = {
         {
             id: "g053_s01",
             name: "艾利亚·罗森伯格",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -198,7 +198,7 @@ const gameData = {
         {
             id: "g053_s04",
             name: "言藏美鹤",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -242,8 +242,8 @@ const gameData = {
         // 多家良清乃
         {
             id: "g053_s07",
-            name: "配角",
-            gender: "male",
+            name: "多家良清乃",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -258,7 +258,7 @@ const gameData = {
         {
             id: "g053_s08",
             name: "宇贺谷静纪",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -271,7 +271,7 @@ const gameData = {
         {
             id: "g053_s09",
             name: "菲亚",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
