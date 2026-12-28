@@ -114,7 +114,7 @@ const gameData = {
         {
             id: "g052_s02",
             name: "安杰拉·奥尔斯泰特·提米拉纳",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -156,7 +156,7 @@ const gameData = {
         {
             id: "g052_s05",
             name: "卡斯·库根",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -170,7 +170,7 @@ const gameData = {
         {
             id: "g052_s06",
             name: "克劳迪娅·法里亚斯·提米拉纳",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -198,7 +198,7 @@ const gameData = {
         {
             id: "g052_s08",
             name: "伊诺",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -212,7 +212,7 @@ const gameData = {
         {
             id: "g052_s09",
             name: "伊莎贝拉·法里亚斯·尤贝尔维克",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -268,7 +268,7 @@ const gameData = {
         {
             id: "g052_s13",
             name: "妮尔达·巴雷托斯·雷安德尔",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
