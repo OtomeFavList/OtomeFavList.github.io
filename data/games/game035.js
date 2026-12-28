@@ -317,7 +317,7 @@ const gameData = {
         {
             id: "g035_fs03",
             name: "Dahee",
-            gender: "female",
+            gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
@@ -369,7 +369,7 @@ const gameData = {
         {
             id: "g035_fs07",
             name: "Renée",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: false,
