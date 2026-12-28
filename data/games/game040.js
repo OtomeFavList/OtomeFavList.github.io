@@ -148,7 +148,7 @@ const gameData = {
         {
             id: "g040_s04",
             name: "可莉诺·基斯贝尔特",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -160,7 +160,7 @@ const gameData = {
         // 奥利文·克洛伊兹
         {
             id: "g040_s05",
-            name: "配角",
+            name: "奥利文·克洛伊兹",
             gender: "male",
             isHidden: false,
             isFD: false,
