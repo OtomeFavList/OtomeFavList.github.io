@@ -130,7 +130,7 @@ const gameData = {
         {
             id: "g064_s02",
             name: "堇",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
