@@ -142,7 +142,7 @@ const gameData = {
         {
             id: "g076_s04",
             name: "八濑千羽",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
