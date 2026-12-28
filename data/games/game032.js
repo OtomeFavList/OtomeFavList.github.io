@@ -37,6 +37,23 @@ const gameData = {
                             "char/032/Lulu7.png"], type: "fd" }
             ]
         },
+        // 艾米
+        {
+            id: "g032_cf01",
+            name: "艾米",
+            fdName: ["米菈"],
+            gender: "female",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            cpOnlyFemale: true,
+            images: [
+                { srcList: ["char/032/Amy.png"], type: "base" },
+                { srcList: ["char/032/Amy2.jpg",
+                            "char/032/Amy3.jpg"], type: "fd" }
+            ]
+        },
         // 阿尔贝罗·加雷
         {
             id: "g032_m01",
