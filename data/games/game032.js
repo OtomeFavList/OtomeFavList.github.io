@@ -132,7 +132,7 @@ const gameData = {
             id: "g032_m07",
             name: "艾米",
             fdName: ["米菈"],
-            gender: "female",
+            gender: "male",
             isHidden: false,
             isFD: false,
             images: [
@@ -267,7 +267,7 @@ const gameData = {
         {
             id: "g032_s07",
             name: "瓦罗纳",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
