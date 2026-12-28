@@ -55,8 +55,8 @@ const gameData = {
             isFD: false,
             images: [
                 { srcList: ["char/063/Chuubou.jpg"], type: "base" },
-                { srcList: ["char/063/Chuubou.2.jpg",
-                            "char/063/Chuubou.3.png"], type: "fd" }
+                { srcList: ["char/063/Chuubou2.jpg",
+                            "char/063/Chuubou3.png"], type: "fd" }
             ]
         },
         // 玄德
