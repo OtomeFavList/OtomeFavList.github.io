@@ -42,8 +42,8 @@ const gameData = {
             isFD: false,
             images: [
                 { srcList: ["char/063/Bunjaku.jpg"], type: "base" },
-                { srcList: ["char/063/Bunjaku.2.jpg",
-                            "char/063/Bunjaku.3.png"], type: "fd" }
+                { srcList: ["char/063/Bunjaku2.jpg",
+                            "char/063/Bunjaku3.png"], type: "fd" }
             ]
         },
         // 仲谋
@@ -68,7 +68,7 @@ const gameData = {
             isFD: false,
             images: [
                 { srcList: ["char/063/Gentoku.jpg"], type: "base" },
-                { srcList: ["char/063/Gentoku.2.jpg",
+                { srcList: ["char/063/Gentoku2.jpg",
                             "char/063/Gentoku3.png"], type: "fd" }
             ]
         },
