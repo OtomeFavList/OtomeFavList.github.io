@@ -155,8 +155,8 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/061/Akira.jpg",
-                            "char/061/Akira2.jpg"], type: "base" }
+                { srcList: ["char/061/Akira2.jpg",
+                            "char/061/Akira.jpg"], type: "base" }
             ]
         },
         // 弥生一伽
@@ -169,8 +169,8 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/061/Ichika.jpg",
-                            "char/061/Ichika2.jpg"], type: "base" }
+                { srcList: ["char/061/Ichika2.jpg",
+                            "char/061/Ichika.jpg"], type: "base" }
             ]
         },
         // 真波熏
@@ -183,8 +183,8 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/061/Kaoru.jpg",
-                            "char/061/Kaoru2.jpg"], type: "base" }
+                { srcList: ["char/061/Kaoru2.jpg",
+                            "char/061/Kaoru.jpg"], type: "base" }
             ]
         },
         // 月城秋桐·冬桐
@@ -197,8 +197,8 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/061/Toudou.jpg",
-                            "char/061/Toudou2.jpg"], type: "base" }
+                { srcList: ["char/061/Toudou2.jpg",
+                            "char/061/Toudou.jpg"], type: "base" }
             ]
         },
         // 月城蓉市
@@ -211,8 +211,8 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/061/Youichi.jpg",
-                            "char/061/Youichi2.jpg"], type: "base" }
+                { srcList: ["char/061/Youichi2.jpg",
+                            "char/061/Youichi.jpg"], type: "base" }
             ]
         },
         // 时生悠人
@@ -225,8 +225,8 @@ const gameData = {
             isSub: true,
             isFdSub: false,
             images: [
-                { srcList: ["char/061/Yuuto.jpg",
-                            "char/061/Yuuto2.jpg"], type: "base" }
+                { srcList: ["char/061/Yuuto2.jpg",
+                            "char/061/Yuuto.jpg"], type: "base" }
             ]
         }
     ]
