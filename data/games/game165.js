@@ -1,7 +1,7 @@
 // ✅已核对信息
 const gameData = {
     id: "game165", // 全局唯一ID，不可重复，如 game001
-    name: "迂回落幕的终章-蝶与花的鸟笼-",
+    name: "殊途落幕-蝶华的鸟笼-",
     year: "2027",
     publisher: ["神海処"],
     cnStudio: "无瑟、连锁",
