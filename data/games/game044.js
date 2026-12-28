@@ -182,7 +182,7 @@ const gameData = {
         {
             id: "g044_s01",
             name: "逸色绚芽",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -196,7 +196,7 @@ const gameData = {
         {
             id: "g044_s02",
             name: "飞騨咲耶果",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -210,7 +210,7 @@ const gameData = {
         {
             id: "g044_s03",
             name: "逸色翼",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -224,7 +224,7 @@ const gameData = {
         {
             id: "g044_s04",
             name: "美住丽歌",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -251,7 +251,7 @@ const gameData = {
             id: "g044_s06",
             name: "优衣",
             fdName: ["月神优衣"],
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -264,7 +264,7 @@ const gameData = {
         {
             id: "g044_fs01",
             name: "天堂雏菊",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: false,
@@ -316,7 +316,7 @@ const gameData = {
         {
             id: "g044_fs05",
             name: "津津良未子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: false,
