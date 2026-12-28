@@ -181,7 +181,7 @@ const gameData = {
         {
             id: "g056_s09",
             name: "玛尔贝利·格里姆维奇",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
