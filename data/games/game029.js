@@ -282,7 +282,7 @@ const gameData = {
         {
             id: "g029_s11",
             name: "史黛拉",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
