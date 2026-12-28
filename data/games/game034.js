@@ -74,7 +74,7 @@ const gameData = {
         {
             id: "g034_s01",
             name: "折笠未步",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -106,7 +106,7 @@ const gameData = {
         {
             id: "g034_s03",
             name: "柊闲音",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
