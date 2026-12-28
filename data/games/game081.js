@@ -138,7 +138,7 @@ const gameData = {
         {
             id: "g081_s01",
             name: "アニス·ロシェット",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -194,7 +194,7 @@ const gameData = {
         {
             id: "g081_s05",
             name: "エア",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -208,7 +208,7 @@ const gameData = {
         {
             id: "g081_s06",
             name: "エルギラ·ファルコニア",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -236,7 +236,7 @@ const gameData = {
         {
             id: "g081_s08",
             name: "グレース·カルド",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -250,7 +250,7 @@ const gameData = {
         {
             id: "g081_s09",
             name: "イリーナ·クライン",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -292,7 +292,7 @@ const gameData = {
         {
             id: "g081_s12",
             name: "メアリーゼ·ジルナドーレ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
