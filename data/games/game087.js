@@ -78,7 +78,7 @@ const gameData = {
         {
             id: "g087_s01",
             name: "鳴海暁乃",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -131,7 +131,7 @@ const gameData = {
         {
             id: "g087_s05",
             name: "梶間ナツコ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
