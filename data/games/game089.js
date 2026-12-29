@@ -224,7 +224,7 @@ const gameData = {
         {
             id: "g089_s02",
             name: "今井真秀子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -237,7 +237,7 @@ const gameData = {
         {
             id: "g089_s03",
             name: "朝日奈美和",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
