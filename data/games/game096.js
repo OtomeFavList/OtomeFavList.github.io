@@ -123,7 +123,7 @@ const gameData = {
         {
             id: "g096_s04",
             name: "カルドゥエーリス·エリコ·ホレグ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -136,7 +136,7 @@ const gameData = {
         {
             id: "g096_s05",
             name: "クーラ·エリコ·プレゼンス",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -188,7 +188,7 @@ const gameData = {
         {
             id: "g096_s09",
             name: "ミシュマール·リブナ·ヴァーチュ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
