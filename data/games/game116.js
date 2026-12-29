@@ -140,7 +140,7 @@ const gameData = {
         {
             id: "g116_s01",
             name: "アデーレ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
