@@ -175,7 +175,7 @@ const gameData = {
         {
             id: "g104_s07",
             name: "グラシア",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
