@@ -166,7 +166,7 @@ const gameData = {
         {
             id: "g86_s03",
             name: "捌沢明",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -198,7 +198,7 @@ const gameData = {
         {
             id: "g86_s05",
             name: "参河利保子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
