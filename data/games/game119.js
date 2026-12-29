@@ -30,7 +30,7 @@ const gameData = {
         {
             id: "g119_m01",
             name: "黑田长政",
-            gender: "female",
+            gender: "male",
             isHidden: false,
             isFD: false,
             isSub: false,
@@ -127,7 +127,7 @@ const gameData = {
         {
             id: "g119_s01",
             name: "筒見屋あやめ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -244,7 +244,7 @@ const gameData = {
         {
             id: "g119_s10",
             name: "ターラ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -257,7 +257,7 @@ const gameData = {
         {
             id: "g119_s11",
             name: "筒見屋つばき",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
