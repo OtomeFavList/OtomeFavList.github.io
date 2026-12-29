@@ -109,7 +109,7 @@ const gameData = {
         {
             id: "g098_s01",
             name: "水島明日香",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
