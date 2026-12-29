@@ -288,7 +288,7 @@ const gameData = {
         {
             id: "g110_s02",
             name: "渋谷友千香",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
