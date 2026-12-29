@@ -100,7 +100,7 @@ const gameData = {
         {
             id: "g091_s02",
             name: "三嶋杏",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -126,7 +126,7 @@ const gameData = {
         {
             id: "g091_s04",
             name: "佐和果鈴",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -165,7 +165,7 @@ const gameData = {
         {
             id: "g091_s07",
             name: "絢瀬琴乃",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -191,7 +191,7 @@ const gameData = {
         {
             id: "g091_s09",
             name: "本郷真奈美",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -204,7 +204,7 @@ const gameData = {
         {
             id: "g091_s10",
             name: "倉科繭",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -269,7 +269,7 @@ const gameData = {
         {
             id: "g091_s15",
             name: "神田麗子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -308,7 +308,7 @@ const gameData = {
         {
             id: "g091_s18",
             name: "有村咲乃",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -360,7 +360,7 @@ const gameData = {
         {
             id: "g091_s22",
             name: "有村歌子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
