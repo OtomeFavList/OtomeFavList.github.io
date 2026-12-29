@@ -1,4 +1,5 @@
 // ✅已核对信息
+// ℹ️角色名未校对
 const gameData = {
     id: "game119", // 全局唯一ID，不可重复，如 game001
     name: "遥远时空7",
@@ -13,10 +14,10 @@ const gameData = {
     ],
     cover: "game/119.jpg", // 相对路径，游戏封面
     charList: [
-        // 天野七緒
+        // 天野七绪
         {
             id: "g119_f01",
-            name: "天野七緒",
+            name: "天野七绪",
             gender: "female",
             isHidden: false,    // true=隐藏角色，开关控制是否展示该角色
             isFD: false,    // true=续作/FD专属角色，开关控制是否展示该角色
