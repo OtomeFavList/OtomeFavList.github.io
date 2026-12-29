@@ -116,7 +116,7 @@ const gameData = {
         {
             id: "g097_s01",
             name: "土萌未莉",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -144,7 +144,7 @@ const gameData = {
         {
             id: "g097_s03",
             name: "春名真琴",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -158,7 +158,7 @@ const gameData = {
         {
             id: "g097_s04",
             name: "七海まゆみ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -172,7 +172,7 @@ const gameData = {
         {
             id: "g097_s05",
             name: "東月小百合",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
