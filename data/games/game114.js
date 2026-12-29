@@ -28,6 +28,21 @@ const gameData = {
                             "char/114/Fuka3.jpg"], type: "base" },      // 默认基础图，始终加载
             ]
         },
+        // パシェ
+        {
+            id: "g114_cf01",
+            name: "パシェ",
+            gender: "female",
+            isHidden: false,
+            isFD: false,
+            isSub: false,
+            isFdSub: false,
+            cpOnlyFemale: true,
+            images: [
+                { srcList: ["char/114/Pashet.jpg",
+                            "char/114/Pashet2.jpg"], type: "base" }
+            ]
+        },
         // アルファーニ
         {
             id: "g114_m01",
@@ -192,7 +207,7 @@ const gameData = {
         {
             id: "g114_s01",
             name: "アンデ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -219,7 +234,7 @@ const gameData = {
         {
             id: "g114_s03",
             name: "グレーテル",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -247,7 +262,7 @@ const gameData = {
         {
             id: "g114_s05",
             name: "ハイディ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
