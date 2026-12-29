@@ -142,7 +142,7 @@ const gameData = {
         {
             id: "g100_s05",
             name: "エイラ·ハーウィック",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -220,7 +220,7 @@ const gameData = {
         {
             id: "g100_s11",
             name: "モーフィア·ハルムショー",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -233,7 +233,7 @@ const gameData = {
         {
             id: "g100_s12",
             name: "シャノン·メロウェイ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
