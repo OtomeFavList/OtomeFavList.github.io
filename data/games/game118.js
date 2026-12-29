@@ -102,7 +102,7 @@ const gameData = {
         {
             id: "g118_s01",
             name: "アイーダ·ファルコーネ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -167,7 +167,7 @@ const gameData = {
         {
             id: "g118_s06",
             name: "子守",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -180,7 +180,7 @@ const gameData = {
         {
             id: "g118_s07",
             name: "クリステル",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -258,7 +258,7 @@ const gameData = {
         {
             id: "g118_s13",
             name: "レベッカ·ロッソ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
