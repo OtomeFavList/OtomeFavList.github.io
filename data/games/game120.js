@@ -148,7 +148,7 @@ const gameData = {
         {
             id: "g120_s02",
             name: "東雲リーゼ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -161,7 +161,7 @@ const gameData = {
         {
             id: "g120_s03",
             name: "間宮リツ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
