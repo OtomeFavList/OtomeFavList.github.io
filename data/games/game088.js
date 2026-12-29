@@ -149,7 +149,7 @@ const gameData = {
         {
             id: "g088_s05",
             name: "シオン",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -188,7 +188,7 @@ const gameData = {
         {
             id: "g088_s08",
             name: "ヤシロ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
