@@ -242,7 +242,7 @@ const gameData = {
         {
             id: "g102_s08",
             name: "御山紗菜",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
