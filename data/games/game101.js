@@ -115,7 +115,7 @@ const gameData = {
         {
             id: "g101_s02",
             name: "カーミラ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
