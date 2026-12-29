@@ -192,7 +192,7 @@ const gameData = {
         {
             id: "g099_s07",
             name: "リビティナ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
