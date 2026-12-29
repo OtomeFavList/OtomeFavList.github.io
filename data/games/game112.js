@@ -162,7 +162,7 @@ const gameData = {
         {
             id: "g112_s05",
             name: "陽菜",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
