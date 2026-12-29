@@ -94,7 +94,7 @@ const gameData = {
         {
             id: "g090_s02",
             name: "三嶋杏",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -159,7 +159,7 @@ const gameData = {
         {
             id: "g090_s07",
             name: "北大路リカ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -172,7 +172,7 @@ const gameData = {
         {
             id: "g090_s08",
             name: "前園マミ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -198,7 +198,7 @@ const gameData = {
         {
             id: "g090_s10",
             name: "神田麗子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
