@@ -121,7 +121,7 @@ const gameData = {
         {
             id: "g095_s01",
             name: "安曇涼羽",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
