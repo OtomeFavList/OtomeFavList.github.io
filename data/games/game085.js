@@ -181,7 +181,7 @@ const gameData = {
         {
             id: "g086_s05",
             name: "神保咲子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -226,7 +226,7 @@ const gameData = {
         {
             id: "g086_s08",
             name: "岡本八重",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
