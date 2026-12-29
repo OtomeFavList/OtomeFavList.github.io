@@ -170,7 +170,7 @@ const gameData = {
         {
             id: "g106_s01",
             name: "小野田千代美",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -184,7 +184,7 @@ const gameData = {
         {
             id: "g106_s02",
             name: "西本はるひ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -198,7 +198,7 @@ const gameData = {
         {
             id: "g106_s03",
             name: "花椿姫子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -212,7 +212,7 @@ const gameData = {
         {
             id: "g106_s04",
             name: "水島密",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -226,7 +226,7 @@ const gameData = {
         {
             id: "g106_s05",
             name: "藤堂竜子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
