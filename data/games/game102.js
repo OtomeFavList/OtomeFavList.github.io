@@ -164,7 +164,7 @@ const gameData = {
         {
             id: "g102_s02",
             name: "エレナ·アンダーリン",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -216,7 +216,7 @@ const gameData = {
         {
             id: "g102_s06",
             name: "河見ナツ子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
