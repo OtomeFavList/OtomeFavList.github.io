@@ -190,7 +190,7 @@ const gameData = {
         {
             id: "g139_s01",
             name: "天羽菜美",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -217,7 +217,7 @@ const gameData = {
         {
             id: "g139_s03",
             name: "冬海笙子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
