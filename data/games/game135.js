@@ -168,7 +168,7 @@ const gameData = {
         {
             id: "g135_s07",
             name: "夏目悠希",
-            gender: "female",
+            gender: "male",
             isHidden: false,
             isFD: false,
             isSub: true,
