@@ -136,7 +136,7 @@ const gameData = {
         {
             id: "g142_s02",
             name: "神産巣日神",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
