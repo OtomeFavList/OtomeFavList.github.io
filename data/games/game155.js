@@ -113,7 +113,7 @@ const gameData = {
         {
             id: "g155_s01",
             name: "高梨あい",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -165,7 +165,7 @@ const gameData = {
         {
             id: "g155_s05",
             name: "青空風音",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -206,7 +206,7 @@ const gameData = {
         {
             id: "g155_s08",
             name: "天羽志乃",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
