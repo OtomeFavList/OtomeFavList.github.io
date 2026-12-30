@@ -171,7 +171,7 @@ const gameData = {
         {
             id: "g123_s05",
             name: "イグニス",
-            gender: "戦場の円舞曲",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
