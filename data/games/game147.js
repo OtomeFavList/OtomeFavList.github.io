@@ -159,7 +159,7 @@ const gameData = {
         // 謎のカエルその1
         {
             id: "g147_s01",
-            name: "配角",
+            name: "謎のカエルその1",
             gender: "male",
             isHidden: false,
             isFD: false,
@@ -172,7 +172,7 @@ const gameData = {
         // 謎のカエルその2
         {
             id: "g147_s02",
-            name: "配角",
+            name: "謎のカエルその2",
             gender: "male",
             isHidden: false,
             isFD: false,
