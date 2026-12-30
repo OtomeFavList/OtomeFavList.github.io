@@ -124,7 +124,7 @@ const gameData = {
         {
             id: "g127_s01",
             name: "眞泉千種",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
