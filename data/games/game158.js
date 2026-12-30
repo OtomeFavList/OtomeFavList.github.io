@@ -276,7 +276,7 @@ const gameData = {
         {
             id: "g158_s12",
             name: "支倉ダイアン",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -591,7 +591,7 @@ const gameData = {
         {
             id: "g158_s36",
             name: "河原崎莉子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -630,7 +630,7 @@ const gameData = {
         {
             id: "g158_s39",
             name: "支倉ショーナ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
