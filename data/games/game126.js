@@ -257,7 +257,7 @@ const gameData = {
         {
             id: "g126_s12",
             name: "リャナンシー",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
