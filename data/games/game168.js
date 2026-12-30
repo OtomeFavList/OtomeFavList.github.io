@@ -269,7 +269,7 @@ const gameData = {
         {
             id: "g168_s07",
             name: "八雲都",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
