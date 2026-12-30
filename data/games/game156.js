@@ -152,7 +152,7 @@ const gameData = {
         {
             id: "g156_s05",
             name: "金久保奏",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -178,7 +178,7 @@ const gameData = {
         {
             id: "g156_s07",
             name: "金久保詩",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
