@@ -118,7 +118,7 @@ const gameData = {
         {
             id: "g130_s01",
             name: "末永歌奈",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
