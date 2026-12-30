@@ -148,7 +148,7 @@ const gameData = {
         {
             id: "g171_s01",
             name: "平千歳",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -187,7 +187,7 @@ const gameData = {
         {
             id: "g171_s04",
             name: "シリン",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -213,7 +213,7 @@ const gameData = {
         {
             id: "g171_s06",
             name: "藤原紫",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
