@@ -159,7 +159,7 @@ const gameData = {
         {
             id: "g125_s05",
             name: "守田優花",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -185,7 +185,7 @@ const gameData = {
         {
             id: "g125_s07",
             name: "櫻小路信子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -198,7 +198,7 @@ const gameData = {
         {
             id: "g125_s08",
             name: "立垣トミ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
