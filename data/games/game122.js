@@ -192,7 +192,7 @@ const gameData = {
         {
             id: "g122_s07",
             name: "黒沢潤子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -244,7 +244,7 @@ const gameData = {
         {
             id: "g122_s11",
             name: "姫宮りか",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -270,7 +270,7 @@ const gameData = {
         {
             id: "g122_s13",
             name: "山田のばら",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -283,7 +283,7 @@ const gameData = {
         {
             id: "g122_s14",
             name: "白鳥由香里",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
