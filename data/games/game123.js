@@ -223,7 +223,7 @@ const gameData = {
         {
             id: "g123_s09",
             name: "キオラ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -275,7 +275,7 @@ const gameData = {
         {
             id: "g123_s13",
             name: "ユリアナ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
