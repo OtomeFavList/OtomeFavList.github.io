@@ -124,7 +124,7 @@ const gameData = {
         {
             id: "g166_s01",
             name: "三鹰秋奈",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
