@@ -126,7 +126,7 @@ const gameData = {
         {
             id: "g141_s01",
             name: "高原エリカ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -152,7 +152,7 @@ const gameData = {
         {
             id: "g141_s03",
             name: "八坂真緒",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -191,7 +191,7 @@ const gameData = {
         {
             id: "g141_s06",
             name: "沙那",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
