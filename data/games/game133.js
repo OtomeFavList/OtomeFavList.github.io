@@ -111,7 +111,7 @@ const gameData = {
         {
             id: "g133_s01",
             name: "春村真亜耶",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
