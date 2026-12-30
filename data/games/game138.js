@@ -231,7 +231,7 @@ const gameData = {
         {
             id: "g138_s10",
             name: "花山紬",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
