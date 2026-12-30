@@ -139,7 +139,7 @@ const gameData = {
         {
             id: "g154_s01",
             name: "藍元グラディス",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -178,7 +178,7 @@ const gameData = {
         {
             id: "g154_s04",
             name: "染河夏実",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -205,7 +205,7 @@ const gameData = {
         {
             id: "g154_s06",
             name: "竹盛紗栄子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -218,7 +218,7 @@ const gameData = {
         {
             id: "g154_s07",
             name: "相羽星花",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
