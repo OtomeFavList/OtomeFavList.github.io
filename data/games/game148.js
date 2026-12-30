@@ -94,7 +94,7 @@ const gameData = {
         },
         // 原田左之助
         {
-            id: "g148_m05",
+            id: "g148_m06",
             name: "原田左之助",
             gender: "male",
             isHidden: false,
@@ -107,7 +107,7 @@ const gameData = {
         },
         // 永仓新八
         {
-            id: "g148_m05",
+            id: "g148_m07",
             name: "永仓新八",
             gender: "male",
             isHidden: false,
@@ -120,7 +120,7 @@ const gameData = {
         },
         // 冲田总司
         {
-            id: "g148_m05",
+            id: "g148_m08",
             name: "冲田总司",
             gender: "male",
             isHidden: false,
@@ -133,7 +133,7 @@ const gameData = {
         },
         // 山崎烝
         {
-            id: "g148_m05",
+            id: "g148_m09",
             name: "山崎烝",
             gender: "male",
             isHidden: false,
