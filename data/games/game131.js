@@ -140,7 +140,7 @@ const gameData = {
         {
             id: "g131_s04",
             name: "マリス",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
