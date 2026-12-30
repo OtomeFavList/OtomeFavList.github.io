@@ -120,7 +120,7 @@ const gameData = {
         },
         // 早月千代
         {
-            id: "g127_s01",
+            id: "g124_s01",
             name: "早月千代",
             gender: "female",
             isHidden: false,
@@ -133,7 +133,7 @@ const gameData = {
         },
         // 片桐銀次郎
         {
-            id: "g127_s02",
+            id: "g124_s02",
             name: "片桐銀次郎",
             gender: "male",
             isHidden: false,
@@ -147,7 +147,7 @@ const gameData = {
         },
         // 佐伯雛子
         {
-            id: "g127_s03",
+            id: "g124_s03",
             name: "佐伯雛子",
             gender: "female",
             isHidden: false,
@@ -160,7 +160,7 @@ const gameData = {
         },
         // 葛城清隆
         {
-            id: "g127_s04",
+            id: "g124_s04",
             name: "葛城清隆",
             gender: "male",
             isHidden: false,
@@ -173,7 +173,7 @@ const gameData = {
         },
         // 西原七緒
         {
-            id: "g127_s05",
+            id: "g124_s05",
             name: "西原七緒",
             gender: "female",
             isHidden: false,
@@ -186,7 +186,7 @@ const gameData = {
         },
         // 葉山聡介
         {
-            id: "g127_s06",
+            id: "g124_s06",
             name: "葉山聡介",
             gender: "male",
             isHidden: false,
@@ -199,7 +199,7 @@ const gameData = {
         },
         // 菅春次郎
         {
-            id: "g127_s07",
+            id: "g124_s07",
             name: "菅春次郎",
             gender: "male",
             isHidden: false,
@@ -212,7 +212,7 @@ const gameData = {
         },
         // 泉高之
         {
-            id: "g127_s08",
+            id: "g124_s08",
             name: "泉高之",
             gender: "male",
             isHidden: false,
