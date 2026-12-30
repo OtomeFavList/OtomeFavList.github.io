@@ -28,6 +28,21 @@ const gameData = {
                             "char/170/Nozomi2.png"], type: "base" },
             ]
         },
+        // 梶原朔
+        {
+            id: "g170_cf01",
+            name: "梶原朔",
+            gender: "female",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            cpOnlyFemale: true,
+            images: [
+                { srcList: ["char/170/Saku.jpg",
+                            "char/170/Saku2.png"], type: "base" }
+            ]
+        },
         // 平敦盛
         {
             id: "g170_m01",
@@ -214,7 +229,7 @@ const gameData = {
         {
             id: "g170_s01",
             name: "二位ノ尼",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
