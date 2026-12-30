@@ -152,7 +152,7 @@ const gameData = {
         {
             id: "g157_s05",
             name: "星月琥春",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -180,7 +180,7 @@ const gameData = {
         {
             id: "g157_s07",
             name: "春名真琴",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
