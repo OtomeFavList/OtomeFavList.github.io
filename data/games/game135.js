@@ -90,7 +90,7 @@ const gameData = {
         {
             id: "g135_s01",
             name: "太宰ともゑ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -155,7 +155,7 @@ const gameData = {
         {
             id: "g135_s06",
             name: "日生紫",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -168,7 +168,7 @@ const gameData = {
         {
             id: "g135_s07",
             name: "夏目悠希",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
