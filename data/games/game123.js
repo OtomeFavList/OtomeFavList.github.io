@@ -145,7 +145,7 @@ const gameData = {
         {
             id: "g123_s03",
             name: "コレット",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
