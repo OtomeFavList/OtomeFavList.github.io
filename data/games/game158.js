@@ -487,7 +487,7 @@ const gameData = {
         {
             id: "g158_s28",
             name: "小日向光",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -513,7 +513,7 @@ const gameData = {
         {
             id: "g158_s30",
             name: "小日向心",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -654,7 +654,7 @@ const gameData = {
         },
         // 伊泉忍
         {
-            id: "g158_s40",
+            id: "g158_s41",
             name: "伊泉忍",
             gender: "male",
             isHidden: false,
@@ -667,7 +667,7 @@ const gameData = {
         },
         // 湊柊護
         {
-            id: "g158_s41",
+            id: "g158_s42",
             name: "湊柊護",
             gender: "male",
             isHidden: false,
@@ -680,7 +680,7 @@ const gameData = {
         },
         // 真島竣
         {
-            id: "g158_s42",
+            id: "g158_s43",
             name: "真島竣",
             gender: "male",
             isHidden: false,
@@ -693,7 +693,7 @@ const gameData = {
         },
         // 黛静馬
         {
-            id: "g158_s43",
+            id: "g158_s44",
             name: "黛静馬",
             gender: "male",
             isHidden: false,
@@ -709,7 +709,7 @@ const gameData = {
         },
         // 永福武志
         {
-            id: "g158_s44",
+            id: "g158_s45",
             name: "永福武志",
             gender: "male",
             isHidden: false,
@@ -722,7 +722,7 @@ const gameData = {
         },
         // 妹尾匡
         {
-            id: "g158_s45",
+            id: "g158_s46",
             name: "妹尾匡",
             gender: "male",
             isHidden: false,
@@ -738,7 +738,7 @@ const gameData = {
         },
         // 新飯田輝実
         {
-            id: "g158_s46",
+            id: "g158_s47",
             name: "新飯田輝実",
             gender: "male",
             isHidden: false,
@@ -751,7 +751,7 @@ const gameData = {
         },
         // 蜂屋鉄
         {
-            id: "g158_s47",
+            id: "g158_s48",
             name: "蜂屋鉄",
             gender: "male",
             isHidden: false,
@@ -764,7 +764,7 @@ const gameData = {
         },
         // 八神巴
         {
-            id: "g158_s48",
+            id: "g158_s49",
             name: "八神巴",
             gender: "male",
             isHidden: false,
@@ -777,7 +777,7 @@ const gameData = {
         },
         // 夏凪瞳弥
         {
-            id: "g158_s49",
+            id: "g158_s50",
             name: "夏凪瞳弥",
             gender: "male",
             isHidden: false,
@@ -790,7 +790,7 @@ const gameData = {
         },
         // 鴨田侑
         {
-            id: "g158_s50",
+            id: "g158_s51",
             name: "鴨田侑",
             gender: "male",
             isHidden: false,
@@ -803,7 +803,7 @@ const gameData = {
         },
         // 小日向勇気
         {
-            id: "g158_s51",
+            id: "g158_s52",
             name: "小日向勇気",
             gender: "male",
             isHidden: false,
@@ -816,7 +816,7 @@ const gameData = {
         },
         // 姫宮悠李
         {
-            id: "g158_s52",
+            id: "g158_s53",
             name: "姫宮悠李",
             gender: "male",
             isHidden: false,
@@ -829,7 +829,7 @@ const gameData = {
         },
         // 碓氷光
         {
-            id: "g158_s53",
+            id: "g158_s54",
             name: "碓氷光",
             gender: "male",
             isHidden: false,
