@@ -122,7 +122,7 @@ const gameData = {
         {
             id: "g127_s01",
             name: "早月千代",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -149,7 +149,7 @@ const gameData = {
         {
             id: "g127_s03",
             name: "佐伯雛子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -175,7 +175,7 @@ const gameData = {
         {
             id: "g127_s05",
             name: "西原七緒",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
