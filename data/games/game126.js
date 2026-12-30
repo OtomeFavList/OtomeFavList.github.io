@@ -124,7 +124,7 @@ const gameData = {
         {
             id: "g126_s02",
             name: "エレイン",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -137,7 +137,7 @@ const gameData = {
         {
             id: "g126_s03",
             name: "ギネヴィア",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -190,7 +190,7 @@ const gameData = {
         {
             id: "g126_s07",
             name: "マリー",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -217,7 +217,7 @@ const gameData = {
         {
             id: "g126_s09",
             name: "モルゴース",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -230,7 +230,7 @@ const gameData = {
         {
             id: "g126_s10",
             name: "ニムエ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
