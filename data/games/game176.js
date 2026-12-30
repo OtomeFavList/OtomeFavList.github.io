@@ -54,6 +54,21 @@ const gameData = {
                             "char/170/Nozomi2.png"], type: "base" },
             ]
         },
+        // 梶原朔
+        {
+            id: "g170_cf01",
+            name: "梶原朔",
+            gender: "female",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            cpOnlyFemale: true,
+            images: [
+                { srcList: ["char/170/Saku.jpg",
+                            "char/170/Saku2.png"], type: "base" }
+            ]
+        },
         // アクラム
         {
             id: "g172_m01",
@@ -495,7 +510,7 @@ const gameData = {
         {
             id: "g172_s01",
             name: "藤姫",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -521,7 +536,7 @@ const gameData = {
         {
             id: "g172_s03",
             name: "ラン",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -547,7 +562,7 @@ const gameData = {
         {
             id: "g172_s05",
             name: "シリン",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -560,7 +575,7 @@ const gameData = {
         {
             id: "g171_s01",
             name: "平千歳",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -599,7 +614,7 @@ const gameData = {
         {
             id: "g171_s04",
             name: "シリン",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -625,7 +640,7 @@ const gameData = {
         {
             id: "g171_s06",
             name: "藤原紫",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -638,7 +653,7 @@ const gameData = {
         {
             id: "g170_s01",
             name: "二位ノ尼",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -690,7 +705,7 @@ const gameData = {
         {
             id: "g170_s05",
             name: "北条政子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
