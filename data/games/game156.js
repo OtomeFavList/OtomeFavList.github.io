@@ -113,7 +113,7 @@ const gameData = {
         {
             id: "g156_s02",
             name: "金久保環",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -126,7 +126,7 @@ const gameData = {
         {
             id: "g156_s03",
             name: "金久保綾子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -165,7 +165,7 @@ const gameData = {
         {
             id: "g156_s06",
             name: "春名真琴",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
