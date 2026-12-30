@@ -147,7 +147,7 @@ const gameData = {
         {
             id: "g137_s04",
             name: "黒川サキ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -225,7 +225,7 @@ const gameData = {
         {
             id: "g137_s10",
             name: "小鳥遊ユリナ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
