@@ -116,7 +116,7 @@ const gameData = {
         {
             id: "g135_s03",
             name: "宮沢夏帆",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
