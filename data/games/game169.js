@@ -183,7 +183,7 @@ const gameData = {
         {
             id: "g169_s04",
             name: "一ノ姫",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -196,7 +196,7 @@ const gameData = {
         {
             id: "g169_s05",
             name: "狭井君",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -209,7 +209,7 @@ const gameData = {
         {
             id: "g169_s06",
             name: "岩長姬",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -313,7 +313,7 @@ const gameData = {
         {
             id: "g169_s14",
             name: "夕霧",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
