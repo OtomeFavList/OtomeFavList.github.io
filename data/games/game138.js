@@ -257,7 +257,7 @@ const gameData = {
         {
             id: "g138_s12",
             name: "？？？",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
