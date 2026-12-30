@@ -139,7 +139,7 @@ const gameData = {
         {
             id: "g160_s03",
             name: "司馬ケイナ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -165,7 +165,7 @@ const gameData = {
         {
             id: "g160_s05",
             name: "御崎メイ",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
