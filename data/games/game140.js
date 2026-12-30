@@ -28,12 +28,27 @@ const gameData = {
             id: "g140_f01",
             name: "小日向かなで",
             gender: "female",
-            isHidden: false,    // true=隐藏角色，开关控制是否展示该角色
-            isFD: false,    // true=续作/FD专属角色，开关控制是否展示该角色
-            isSub: false,    // true=配角，开关控制是否展示该角色
+            isHidden: false,
+            isFD: false,
+            isSub: false,
             images: [
                 { srcList: ["char/140/Kanade.jpg",
-                            "char/140/Kanade2.jpg"], type: "base" },      // 默认基础图，始终加载
+                            "char/140/Kanade2.jpg"], type: "base" },
+            ]
+        },
+        // 支倉仁亜
+        {
+            id: "g140_cf01",
+            name: "支倉仁亜",
+            gender: "female",
+            isHidden: false,
+            isFD: false,
+            isSub: true,
+            isFdSub: false,
+            cpOnlyFemale: true,
+            images: [
+                { srcList: ["char/140/Nia.jpg",
+                            "char/140/Nia2.png"], type: "base" }
             ]
         },
         // 水嶋新
@@ -322,7 +337,7 @@ const gameData = {
         {
             id: "g140_s02",
             name: "御影涼子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -336,7 +351,7 @@ const gameData = {
         {
             id: "g140_s03",
             name: "冥加枝織",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -378,7 +393,7 @@ const gameData = {
         {
             id: "g140_s06",
             name: "円城寺冴香",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -405,7 +420,7 @@ const gameData = {
         {
             id: "g140_fs02",
             name: "碓氷穗乃香",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: false,
