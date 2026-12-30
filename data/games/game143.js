@@ -174,7 +174,7 @@ const gameData = {
         {
             id: "g143_s04",
             name: "ハルピュイア",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
@@ -187,7 +187,7 @@ const gameData = {
         {
             id: "g143_s05",
             name: "進藤鈴菜",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
