@@ -94,7 +94,7 @@ const gameData = {
         {
             id: "g136_s01",
             name: "天海鏡子",
-            gender: "male",
+            gender: "female",
             isHidden: true,
             isFD: false,
             isSub: false,
