@@ -164,7 +164,7 @@ const gameData = {
         {
             id: "g167_s01",
             name: "駒野千代",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
