@@ -281,7 +281,7 @@ const gameData = {
         {
             id: "g170_s05",
             name: "北条政子",
-            gender: "male",
+            gender: "female",
             isHidden: false,
             isFD: false,
             isSub: true,
