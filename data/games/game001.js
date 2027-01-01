@@ -12,7 +12,7 @@ const gameData = {
     art: [
         {name:"RiRi", lang:"en"}
     ],
-    cover: "game/001.jpg",
+    cover: "game/001.png",
     charList: [
         // 莉莉安娜
         {
