@@ -253,10 +253,10 @@ const gameData = {
                             "char/038/Youma2.png"], type: "base" }
             ]
         },
-        // マリク
+        // 玛利克
         {
             id: "g038_fs01",
-            name: "マリク",
+            name: "玛利克",
             gender: "male",
             isHidden: false,
             isFD: false,
