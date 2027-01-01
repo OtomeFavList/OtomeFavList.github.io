@@ -214,6 +214,7 @@ const gameData = {
         {
             id: "g038_s05",
             name: "紫惺",
+            hiddenName: ["季苑"],
             gender: "male",
             isHidden: false,
             isFD: false,
