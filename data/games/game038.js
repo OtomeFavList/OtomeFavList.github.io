@@ -1,6 +1,5 @@
 // data/games/game038.js
 // ✅已核对信息
-// ℹ️部分配角名未校对
 const gameData = {
     id: "game038", // 全局唯一ID，不可重复
     name: "茉莉花之炯 天命胤异传",
