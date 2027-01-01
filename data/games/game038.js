@@ -185,7 +185,7 @@ const gameData = {
         {
             id: "g038_s03",
             name: "后主大人",
-            hiddenName: ["玖燕粋"],
+            hiddenName: ["玖燕粹"],
             gender: "male",
             isHidden: false,
             isFD: false,
